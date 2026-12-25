@@ -72,9 +72,10 @@
         </div>
 
         <div class="hero-trust-note">
+          <span>🌐 Screenshots show the Taiwan edition. The app currently uses Traditional Chinese.</span>
           <span>✓ Optional AES-256 Encrypted Personal Google Drive Backup</span>
           <span>✓ CSV &amp; Financisto Import with Balance Verification</span>
-          <span>✓ Click any emulator demo screen to zoom</span>
+          <span>✓ Click or press Enter on any demo screen to zoom</span>
         </div>
       </div>
 
@@ -85,17 +86,17 @@
         </div>
 
         <div class="hero-stage-right">
-          <div class="device-tablet zoomable" data-caption="Tablet Landscape Cockpit: Safe-to-Spend &amp; savings goals on the left; upcoming bill alerts, accounts &amp; Quick Entries ready on the right">
-            <img src="assets/img/screens/tablet_3pane_cockpit.png" alt="MoneyNorth Tablet Landscape Cockpit" />
+          <div class="device-tablet zoomable" data-caption="Tablet Landscape Dual-Pane Cockpit: Safe-to-Spend &amp; savings goals on the left; upcoming bill alerts, accounts &amp; Quick Entries ready on the right">
+            <img src="assets/img/screens/tablet_3pane_cockpit.png" alt="MoneyNorth Tablet Landscape Dual-Pane Cockpit" />
           </div>
 
-          <div class="watch-card-row zoomable" data-caption="Wear OS Smartwatch: Hands full at the coffee counter? Glance at your wrist for your spending allowance, tap a Quick Entry, or speak one line to log!">
+          <div class="watch-card-row zoomable" data-caption="Wear OS Smartwatch: Hands full at the coffee counter? Glance at your wrist for your spending allowance (tap to mask), tap a Quick Entry, or speak one line to log!">
             <div class="device-watch">
               <img src="assets/img/screens/wear_wrist_cockpit.png" alt="MoneyNorth Wear OS Wrist Cockpit" />
             </div>
             <div class="watch-caption">
               <h4>⌚ Hands Full? Log from Your Wrist</h4>
-              <p>Carrying groceries or grabbing coffee? Glance at your Wear OS watch for your daily allowance (automatically hidden when your phone’s app lock is on), tap a Quick Entry, or dictate two items in one breath.</p>
+              <p>Carrying groceries or grabbing coffee? Glance at your Wear OS watch for your daily allowance (automatically hidden when your phone’s app lock is on, while Quick-Entry names and preset amounts remain visible), tap a Quick Entry, or dictate two items in one breath.</p>
             </div>
           </div>
         </div>
@@ -109,7 +110,7 @@
       <div class="example-walkthrough-banner">
         <h3>🧮 How We Calculate Your Daily Amount (30-Second Walkthrough)</h3>
         <p>
-          Suppose your spendable monthly balance—after setting aside upcoming card payments, recurring bills, and savings goals—is <strong>$10,675</strong> with <strong>7 days left in the month (including today)</strong>. MoneyNorth shows a daily pacing guide of <strong>$1,525/day</strong> (10,675 ÷ 7). This guide recalculates dynamically as you log: <strong>expenses you’ve already logged today are already reflected in your balance and aren’t deducted twice</strong>. Tap the top card anytime to inspect the breakdown separating what is in your bank accounts, what remains spendable, and whether your auto-debit checking account has enough funds. (Because MoneyNorth never connects to your bank, figures reflect the balances you’ve recorded.)
+          Suppose your spendable monthly balance—for example, <code>13,175</code> remaining in your monthly budget minus <code>2,500</code> reserved for an upcoming recurring bill, giving <strong>10,675</strong> (the <code>550</code> badge at the top is a demo points balance)—with <strong>7 days left in the month (including today)</strong>. MoneyNorth shows a daily pacing guide of <strong>1,525/day</strong> (10,675 ÷ 7). This guide recalculates dynamically as you log: <strong>expenses you’ve already logged today are already reflected in your balance and aren’t deducted twice</strong>. Tap the top card anytime to inspect the live breakdown separating what is in your bank accounts, what remains spendable, and whether your auto-debit checking account has enough funds. (Because MoneyNorth never connects to your bank, figures reflect the balances you’ve recorded.)
         </p>
       </div>
 
@@ -283,9 +284,13 @@
     <div class="container split-showcase">
       <div>
         <div class="offline-badge-strip">🛡️ Manual Bill &amp; Statement Checks Work Offline · No Bank Login (Optional AI Scans Require Internet)</div>
-        <h2>Recurring Bills &amp; Credit Card Statement Hub</h2>
+        <h2>Will My Account Cover the Next Two Bills?</h2>
+        <div class="tut-tip-box" style="margin-bottom: 18px;">
+          <strong>Real-world scenario: 74,800 sits in your salary account, yet your card auto-debit could still fail.</strong><br />
+          A <strong>2,500</strong> HOA fee hits on the 27th and a <strong>7,990</strong> card bill hits on the 28th—both drawn from the same checking account holding only <strong>6,200</strong>. After the 27th you still have 3,700, so based on your ledger <strong>the shortfall (4,290) happens on the 28th</strong> (MoneyNorth separates the earliest debit date from the projected first shortfall date; actual bank debit timing always follows your bank). <a href="#tut-3" style="color: var(--primary); font-weight: 700; margin-left: 6px;">See setup &amp; reconciliation steps ▸</a>
+        </div>
         <p style="color: var(--text-secondary); margin-bottom: 22px;">
-          Keep your bank credentials private while staying ahead of auto-debits and credit card statement cutoffs. MoneyNorth clearly separates <strong>reserving, topping up, verifying statements, and recording actual payments</strong>:
+          Keep your bank credentials private while staying ahead of auto-debits and credit card statement cutoffs. MoneyNorth clearly separates <strong>reserving, topping up, reconciling statements, and recording actual payments</strong>:
         </p>
 
         <div class="bill-steps">
@@ -296,29 +301,29 @@
 
           <div class="bill-step">
             <h4>2️⃣ Auto-Debit Shortfall Warning (Move Money in Your Bank First)</h4>
-            <p>MoneyNorth totals upcoming auto-debit bills and card payments per checking account and shows the earliest due date. Short on funds? <strong>Prepare a transfer record—move the money in your banking app first</strong>, then save the pre-filled transfer in MoneyNorth.</p>
+            <p>MoneyNorth totals upcoming auto-debit bills and card payments per checking account and separates earliest debit vs. first shortfall date. Short on funds? <strong>Move the money in your banking app first</strong>, then save the pre-filled transfer record in MoneyNorth (updates your ledger only, without double-counting budget).</p>
           </div>
 
           <div class="bill-step">
-            <h4>3️⃣ Reconcile Statement First, Record Payment After Paying</h4>
-            <p>Enter your card statement total offline (or scan a statement screenshot online with optional AI) to spot near-cutoff charges that posted to next month’s cycle. <strong>Verifying a statement aligns the payable total; once you actually pay your bank, tap “Confirm Paid” to record the payment.</strong></p>
+            <h4>3️⃣ Reconcile Statement Differences First, Tap “Record as Paid” After Paying</h4>
+            <p>Why might your card show 8,640 owed while the statement asks for 7,990? Post-cutoff charges (650) already roll into next cycle, while pre-cutoff merchant posting delays can be deferred in one tap without changing the original purchase date. <strong>Statement checks update payable info only; once paid in your bank, tap “Record as Paid.”</strong></p>
           </div>
         </div>
       </div>
 
       <div class="dual-phone-duo">
-        <div class="zoomable" data-caption="Recurring Bills &amp; Credit Card Hub: Unified bill count, earliest due date, statement check, and Confirm Paid">
+        <div class="zoomable" data-caption="Recurring Bills &amp; Credit Card Hub: Recurring bill check alongside credit card cycle reconciliation (8,640 / 650 / 7,990) and Record as Paid">
           <div class="device-phone">
             <img src="assets/img/screens/phone_recurring_card_verify.png" alt="Recurring Bills and Auto-Debit Shortfall Alert" loading="lazy" />
           </div>
           <div class="screen-caption">▲ Auto-Debit Check &amp; Statement Hub</div>
         </div>
 
-        <div class="zoomable" data-caption="Public Shareable Money Fortune Card: Uses standalone public fortune text with zero personal amounts or private categories">
-          <div style="border-radius: 22px; overflow: hidden; box-shadow: var(--shadow-lg); border: 2px solid rgba(245, 158, 11, 0.45); max-width: 286px; margin: 0 auto;">
-            <img src="assets/img/screens/fortune_slip_card.png" alt="Shareable Public Money Fortune Card" loading="lazy" />
+        <div class="zoomable" data-caption="Lower Home Panorama: 3-Mode Savings Goals, Quick Entries, Receivable Confirm Received, and recent ledger rows">
+          <div class="device-phone">
+            <img src="assets/img/screens/phone_dreams_and_quick_capsules.png" alt="Savings Goals, Quick Entries and Receivables on Home" loading="lazy" />
           </div>
-          <div class="screen-caption">▲ Standalone Public Fortune Card</div>
+          <div class="screen-caption">▲ Goals, Quick Entries &amp; Receivables</div>
         </div>
       </div>
     </div>
@@ -378,12 +383,15 @@
 
       <div class="tut-panel active" id="tut-1" role="tabpanel">
         <div>
+          <div class="tut-tip-box" style="margin-bottom: 16px;">
+            🧭 <strong>Why I Built MoneyNorth:</strong> “I tracked my expenses in Financisto for over a decade—and maintained and published Financisto Classic so it could keep running on modern Android. Building MoneyNorth, the habits I wanted to preserve most were reconciling credit card statements cleanly every month, reviewing shared household spending with family, and carrying forward years of existing ledger history.”
+          </div>
           <div class="tut-steps-list">
             <div class="tut-step-item">
               <div class="step-num">1</div>
               <div>
                 <h4>Choose the Right Number of Categories (Expand Anytime) or Import</h4>
-                <p>Pick a progressive 3-5-8 template: the <strong>Minimal 3-Group template starts with 3 top-level groups pre-allocated at 55% / 25% / 20%</strong> (5- and 8-group tiers add 2-level subcategories, and expanding later preserves any custom category budgets you edited). Migrating from <strong>Financisto (<code>.backup</code>)</strong> or CSV? Import and review your account balances side by side.</p>
+                <p>Pick a progressive 3-5-8 template: the <strong>Minimal 3-Group template starts with 3 top-level groups pre-allocated at 55% / 25% / 20%</strong> (5- and 8-group tiers add 2-level subcategories, and expanding later preserves any custom category budgets you edited). Migrating from <strong>Financisto / Financisto Classic (<code>.backup</code>)</strong> or CSV? Import and review your account balances side by side (note: not every custom third-party metadata field is guaranteed to carry over unchanged).</p>
               </div>
             </div>
             <div class="tut-step-item">
@@ -469,22 +477,22 @@
             <div class="tut-step-item">
               <div class="step-num">1</div>
               <div>
-                <h4>Reserve Monthly Recurring Bills Ahead of Time</h4>
-                <p>Add monthly rent, utilities, or subscriptions (or detect candidates from past entries) so they are set aside from Day 1.</p>
+                <h4>Assign Your Auto-Debit Account &amp; Optional Notification Lead Days</h4>
+                <p>Tap “Recurring · Cards” on Home, tap the <code>✏️</code> pencil next to your credit card, enter the monthly closing day and payment due day, and pick the checking account that pays it (this designates the account inside MoneyNorth only—it never enrolls bank auto-pay). Choose a 1-, 3-, 5-, or 7-day reminder and tap <strong>“Enable Reminders”</strong> if you want system notifications while the app is closed (balances are estimated from your ledger; notification delivery times aren’t guaranteed).</p>
               </div>
             </div>
             <div class="tut-step-item">
               <div class="step-num">2</div>
               <div>
-                <h4>Prepare a Transfer Record (Move Money in Your Banking App First)</h4>
-                <p>When upcoming auto-debits exceed a checking account’s recorded balance, move funds in your real banking app first, then use the alert button to save the matching transfer record in MoneyNorth.</p>
+                <h4>Two Cross-Cycle Cases: Post-Cutoff Purchases vs. Merchant Posting Lag</h4>
+                <p>Suppose your card balance is <code>8,640</code> while your statement asks for <code>7,990</code>: ① purchases after the closing day (<code>650</code>) automatically belong to next cycle; ② if a pre-cutoff swipe posted late at the merchant, tap <strong>“Reconcile Statement Diff”</strong> to enter the bank’s statement total, inspect cycle rows for missing/duplicate/refunded items, or defer delayed charges while keeping their true purchase date (partial screenshots showing only a few rows won’t be mistaken for a full statement total).</p>
               </div>
             </div>
             <div class="tut-step-item">
               <div class="step-num">3</div>
               <div>
-                <h4>Verify Statement Total First, Tap “Confirm Paid” After Paying</h4>
-                <p>Statement verification aligns your bill and defers near-cutoff charges to next cycle—it does not mark the bill paid. After you pay your card in your banking app, enter the positive paid amount and tap “Confirm Paid.”</p>
+                <h4>Move Money or Pay in Your Bank First, Then Tap “Record as Paid”</h4>
+                <p>Locking a verified statement total updates payable info in your ledger only. If your checking account is short, transfer funds in your banking app first and record the top-up transfer; once your card bill is actually paid, tap <strong>“✓ Record as Paid”</strong> (<strong>updates your ledger only—never operates your bank</strong>; partial payments keep the original due date active, and a one-time payment from another account won’t overwrite your default auto-debit account).</p>
               </div>
             </div>
           </div>
@@ -543,12 +551,16 @@
 
       <div class="tut-panel" id="tut-5" role="tabpanel">
         <div>
+          <div class="tut-tip-box" style="margin-bottom: 16px;">
+            🏠 <strong>Share Household Expenses. Keep Personal Spending Private.</strong><br />
+            “I paid the mortgage; you covered groceries. At month-end we can review what we both contributed without handing over our entire private ledgers.” Tag shared expenses as Household (in our demo ledger: <code>34,825</code> total ➔ <code>27,290</code> shared household expenses: <code>23,350</code> housing + <code>3,940</code> dining). <strong>Filtered exports automatically omit your whole-ledger monthly budget, whole-ledger balance, and private notes.</strong>
+          </div>
           <div class="tut-steps-list">
             <div class="tut-step-item">
               <div class="step-num">1</div>
               <div>
-                <h4>Share Filtered Household Reports (Preview Before Sharing)</h4>
-                <p>Filter Reports Center by a household tag or person group, <strong>review the included items, notes, and names</strong>, and export a vertical summary image, offline <code>.xlsx</code>, or Google Sheet (exported Google Sheets are directly readable without your backup passphrase).</p>
+                <h4>Filter by Household Preset ➔ Confirm Export Scope ➔ Share One Month at a Time</h4>
+                <p>Open <strong>“📊 Reports”</strong> (you can switch months freely and <strong>export one month at a time</strong>; for 3/6/12-month trends, use Spending Analytics). Selecting a household preset defaults to hiding private notes and displays a clear scope summary strip (<em>“2026/12 · Household · 4 items · No notes / No IOUs”</em>) before you export a vertical summary image, offline <code>.xlsx</code>, or Google Sheet (exported Google Sheets are directly readable without your backup passphrase).</p>
               </div>
             </div>
             <div class="tut-step-item">
@@ -656,7 +668,7 @@
       <div class="points-two-col">
         <div class="points-box">
           <h3>7 Ways to Earn Points &amp; Caps</h3>
-          <p class="points-box-sub">Calculated deterministically on your device from unique calendar dates (<code>YYYYMMDD</code>) and monthly hygiene actions:</p>
+          <p class="points-box-sub">Calculated deterministically on your device from unique calendar dates (<code>YYYYMMDD</code>) and monthly habits:</p>
 
           <div class="points-table-wrap">
             <table class="points-table">
@@ -769,7 +781,7 @@
           </div>
 
           <div class="tut-tip-box" style="margin-top: 18px;">
-            💡 <strong>Monthly Point Ceilings:</strong> In a 30-day month, 30 checked-in days (<code>300 pts</code>) + four 7-day milestones (<code>120 pts</code>) + all 3 monthly hygiene bonuses (<code>70 pts</code>) + one-time Welcome Bonus (<code>50 pts</code>) = <strong>540 pts</strong> in Month 1 (steady-state ceiling from Month 2 onward = <strong>490 pts</strong> in a 30-day month, or <strong>500 pts</strong> in a 31-day month).
+            💡 <strong>Transparent Monthly Math:</strong> In a 30-day month, 30 checked-in days (<code>300 pts</code>) + four 7-day milestones (<code>120 pts</code>) + all 3 monthly habit bonuses (<code>70 pts</code>) + one-time Welcome Bonus (<code>50 pts</code>) = <strong>540 pts</strong> in Month 1. From Month 2 onward, <strong>when four 7-day milestones fall within a 30-day month you earn 490 pts</strong> (or up to 520 pts if a carried-over streak from the previous month completes a fifth 7-day milestone, and 500–530 pts in a 31-day month).
           </div>
         </div>
       </div>
@@ -795,7 +807,7 @@
               +30 pts at Days 7, 14, 21, and 28
             </div>
             <div class="scenario-math-pill">
-              <strong>④ 3 Monthly Hygiene Habits: +70 pts</strong>
+              <strong>④ 3 Monthly Habits: +70 pts</strong>
               Goal (+20) + Bill confirm (+30) + Backup (+20)
             </div>
           </div>
@@ -807,7 +819,7 @@
             <li>Redeem a <strong>72-Hour Pro Trial Pass (250 pts)</strong> to explore 3/6/12-month Spending Donuts, unlimited goals, and clean reports over the weekend.</li>
             <li>Redeem <strong>5× Extra AI Scans (30 pts × 5 = 150 pts)</strong>—doubling Free monthly AI scans from 5 to 10!</li>
             <li>Redeem <strong>2× Extra Report Exports (60 pts × 2 = 120 pts)</strong> for month-end household settlement.</li>
-            <li><strong>Total spent: 520 pts—with 20 pts left over for Month 2!</strong> (Verified against <code>PlanMapPointsEngine</code> automated tests.)</li>
+            <li><strong>Total spent: 520 pts—with 20 pts left over for Month 2!</strong></li>
           </ul>
         </div>
       </div>
@@ -866,6 +878,10 @@
         <p>Free Forever already includes multi-currency within 5 accounts, group receivable splitting, category budget trackers, Wear OS sync, and personal Google Drive encrypted backup.<br />Local prices, free-trial eligibility, and renewal terms are always shown directly on Google Play at checkout.</p>
       </div>
 
+      <div class="tut-tip-box" style="margin-bottom: 24px;">
+        🤖 <strong>Shared Built-In AI Privacy (Free &amp; Pro):</strong> Free and Pro use the same built-in AI service. When you choose to scan, MoneyNorth sends a resized copy of the selected image to Google. Under the Gemini API Paid Services terms, Google does not use these images or responses to improve its products or train models. Google may retain or review content for security or legal purposes. Please cover names, account numbers and card numbers first. (If a Pro user enables a personal Google AI key, data use and charges depend on that project and applicable regional terms—under the unpaid terms, Google may use submissions for model improvement and human review, so do not submit personal, confidential or sensitive information. If unsure, use built-in scanning or enter details manually.)
+      </div>
+
       <div class="pricing-grid">
         <div class="price-card">
           <div>
@@ -898,10 +914,9 @@
               <li><strong>Unlimited active accounts</strong> &amp; multi-currency wallets (beyond 5)</li>
               <li><strong>Unlimited 3-mode savings goals</strong> (beyond 2)</li>
               <li><strong>Multi-Month Spending Donut comparisons (Last 3, 6 &amp; 12 Months)</strong></li>
-              <li><strong>100 built-in AI receipt &amp; statement scans / month</strong> (up to 170/mo with points)</li>
-              <li><strong>🛡️ Commercial Paid-Tier AI Privacy:</strong> Built-in AI runs on Google’s Paid Services tier—under Google’s paid terms, <strong>your receipts and statements are NOT used to train AI models or reviewed by humans</strong> (unlike free-tier personal API keys)</li>
-              <li>Optional <strong>Personal Google AI Key</strong> (when enabled, used first before built-in quota; 50/day &amp; 500/mo app usage limits; note that unpaid/free-tier personal keys allow Google model training)</li>
-              <li><strong>Unlimited attribution-free</strong> Image, Offline <code>.xlsx</code> &amp; Google Sheets exports</li>
+              <li><strong>100 built-in AI scans / month for receipts &amp; statements</strong> (no key management required; up to 170/mo with points)</li>
+              <li>Optional <strong>Personal Google AI Key</strong> (when enabled, used first with a clear active-channel badge before each scan; 50/day &amp; 500/mo app usage limits; clear anytime to return to built-in quota)</li>
+              <li><strong>Unlimited attribution-free</strong> Image, Offline <code>.xlsx</code> &amp; Google Sheets exports (switch months freely, exporting one month per file)</li>
             </ul>
           </div>
           <a class="btn-primary" style="justify-content: center;" href="#tutorials">📖 Explore the Guide (Wave 1 Taiwan Rollout First)</a>
@@ -915,7 +930,7 @@
             <ul class="price-list">
               <li>Permanent unlock for unlimited active accounts, savings goals &amp; 3/6/12M analytics</li>
               <li>Permanent unlock for unlimited attribution-free report exports</li>
-              <li>Includes 100 monthly built-in <strong>Paid-Tier cloud AI scans (images NOT used for AI model training)</strong> + Pro points packs</li>
+              <li>Includes 100 monthly built-in AI scans (same Paid-Services channel as Free, not used to train models) + Pro points packs</li>
               <li>Optional personal Google AI key support (used first when enabled; clear anytime to return to built-in quota; 50/day &amp; 500/mo app usage limits)</li>
               <li>Restores across Android devices signed into the same Google Play account</li>
             </ul>
@@ -942,7 +957,7 @@
             <span class="faq-icon">＋</span>
           </button>
           <div class="faq-answer">
-            <strong>No.</strong> MoneyNorth operates zero developer-owned ledger servers and never asks for online banking credentials. Your ledger is stored on your device by default (and may be included in Android Auto Backup based on your system settings). Optional Google Drive backups (<code>.pmbackup</code>) are encrypted on-device with your passphrase via <strong>PBKDF2 + AES-256-GCM</strong> using only <code>drive.file</code> (covering files created by the app or explicitly authorized by you; exported Google Sheets reports are directly readable spreadsheets without your backup passphrase). When you use <strong>built-in Cloud AI scanning</strong>, requests run on Google’s commercial <strong>Paid Services tier</strong>—under Google’s paid terms, <strong>your receipt and statement images are NOT used to train AI models or reviewed by humans</strong> (whereas unpaid/free-tier personal API keys allow model training under Google’s free terms), while Firebase App Check and Google Play Integrity process integrity tokens to prevent abuse. See our <a href="privacy.html#en" style="color: var(--primary); font-weight: 700;">Privacy Policy</a>.
+            <strong>No.</strong> MoneyNorth operates zero developer-owned ledger servers and never asks for online banking credentials. Your ledger is stored on your device by default (and may be included in Android Auto Backup based on your system settings). Optional Google Drive backups (<code>.pmbackup</code>) are encrypted on-device with your passphrase via <strong>PBKDF2 + AES-256-GCM</strong> using only <code>drive.file</code> (covering files created by the app or explicitly authorized by you; exported Google Sheets reports are directly readable spreadsheets without your backup passphrase). Free and Pro use the same <strong>built-in AI service</strong>: when you choose to scan, MoneyNorth sends a resized copy of the selected image to Google. Under the Gemini API Paid Services terms, <strong>Google does not use these images or responses to improve its products or train models, though Google may retain or review content for security or legal purposes</strong> (please cover names, account numbers, and card numbers first; if you supply an unpaid personal Google AI key, Google’s unpaid terms allow model improvement and human review), while Firebase App Check and Google Play Integrity process integrity tokens to prevent abuse. See our <a href="privacy.html#en" style="color: var(--primary); font-weight: 700;">Privacy Policy</a>.
           </div>
         </div>
 
@@ -962,13 +977,23 @@
             <span class="faq-icon">＋</span>
           </button>
           <div class="faq-answer">
-            Tag shared groceries, utilities, or trips with a household label or person. At month-end, filter Reports Center by that tag, preview the exact rows and notes to make sure nothing personal is included, and export a clean vertical summary image, offline <code>.xlsx</code>, or Google Sheet.
+            Tag shared groceries, utilities, or housing bills with a household label. At month-end, pick the Household preset in Reports Center (which defaults to hiding private notes and omits whole-ledger monthly budget and balance figures, exporting one month per file), confirm the scope summary strip, and export a vertical summary image, offline <code>.xlsx</code>, or Google Sheet. <a href="#tut-5" style="color: var(--primary); font-weight: 700; margin-left: 6px;">See household steps ▸</a>
           </div>
         </div>
 
         <div class="faq-item">
           <button class="faq-question" aria-expanded="false">
-            <span>Q4. Which regions and languages are open right now?</span>
+            <span>Q4. My bank credited interest (or charged a small fee). How do I handle that without bank sync?</span>
+            <span class="faq-icon">＋</span>
+          </button>
+          <div class="faq-answer">
+            MoneyNorth doesn’t read your bank transactions. When your bank credits interest, record it as <strong>income</strong> in that account on the actual credit date (and record any bank fees as expenses). If a balance doesn’t match and you aren’t sure why, check recent entries first rather than masking unlogged purchases with a balance adjustment.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Q5. Which regions and languages are open right now?</span>
             <span class="faq-icon">＋</span>
           </button>
           <div class="faq-answer">
@@ -978,7 +1003,7 @@
 
         <div class="faq-item">
           <button class="faq-question" aria-expanded="false">
-            <span>Q5. Can travelers or expats in Taiwan scan Taiwan Dual-QR e-invoices?</span>
+            <span>Q6. Can travelers or expats in Taiwan scan Taiwan Dual-QR e-invoices?</span>
             <span class="faq-icon">＋</span>
           </button>
           <div class="faq-answer">
