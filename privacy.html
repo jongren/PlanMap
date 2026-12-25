@@ -166,7 +166,7 @@
       <h3>3. 語音快記與 AI 截圖辨識（兩者接收方不同，皆為選用功能）</h3>
       <ul>
         <li><strong>語音快記：</strong>當您點擊麥克風使用語音記帳（手機或手錶）時，音訊由您裝置內建的語音辨識服務（Android <code>SpeechRecognizer</code>）處理，該系統服務可能依您裝置設定透過網路傳送音訊以轉換為文字。</li>
-        <li><strong>AI 收據與帳單截圖辨識：</strong>首次使用前，App 會顯示明確告知並取得您的同意。僅當您主動選取圖片時，本 App 會將該張縮圖經 <strong>HTTPS/TLS</strong> 傳送給 <strong>Google Gemini API（<code>generativelanguage.googleapis.com</code>）</strong>，用於擷取商家名稱、交易明細、金額、日期及帳單對帳資訊。</li>
+        <li><strong>AI 收據與帳單截圖辨識：</strong>首次使用前，App 會顯示明確告知並取得您的同意。僅當您主動選取圖片時，本 App 會將該張縮圖經 <strong>HTTPS/TLS</strong>（內建額度透過受 <strong>Firebase App Check / Google Play Integrity</strong> 保護之 <strong>Firebase AI Logic</strong> 通道，APK 內不封裝共用裸金鑰；自備金鑰則直連 <code>generativelanguage.googleapis.com</code>）傳送給 <strong>Google Gemini</strong>，用於擷取商家名稱、交易明細、金額、日期及帳單對帳資訊。</li>
         <li>本 App <strong>絕不會</strong>背景掃描您的相簿，亦不會上傳您的帳本資料庫。開發者未自建伺服器保存原圖，但不能以此推論第三方 AI 供應商無短期處理留存；Google Gemini 端之資料處理依所適用之內建或個人 API 服務條款辦理。</li>
         <li>若您於進階設定自行綁定個人 Google AI Studio 金鑰，傳輸同時適用您帳號所屬之 Google AI Studio 服務條款；<strong>若適用免費服務層級限制，請勿傳送含個人資料或敏感帳單之圖片</strong>。不論使用何種方式，傳送前請先裁切或遮蔽卡號、帳號與身分證字號等非必要敏感資訊。</li>
         <li>如不使用語音或 AI 截圖辨識，您仍可完整使用手動記帳、文字連記與台灣電子發票離線雙 QR 掃描等所有本機功能。</li>
@@ -216,7 +216,7 @@
       <h3>3. Voice Input vs. Optional AI Image Scans (Separate Recipients)</h3>
       <ul>
         <li><strong>Speech Recognition:</strong> Voice quick-logging (on phone or watch) uses your device’s built-in speech recognition service (Android <code>SpeechRecognizer</code>), which may process audio online according to your device and speech provider settings.</li>
-        <li><strong>Optional AI Receipt &amp; Statement Scans:</strong> Before first use, MoneyNorth shows an explicit in-app disclosure and requests your consent. For optional AI scans, we send a resized copy of the single image you select over <strong>HTTPS/TLS</strong> to <strong>Google Gemini API (<code>generativelanguage.googleapis.com</code>)</strong> to read merchant names, transactions, amounts, dates, and statement reconciliation details.</li>
+        <li><strong>Optional AI Receipt &amp; Statement Scans:</strong> Before first use, MoneyNorth shows an explicit in-app disclosure and requests your consent. For optional AI scans, we send a resized copy of the single image you select over <strong>HTTPS/TLS</strong> to <strong>Google Gemini</strong> (built-in quota routes through <strong>Firebase AI Logic</strong> protected by <strong>Firebase App Check / Google Play Integrity</strong> with zero shared raw API keys bundled in the app; optional personal keys connect directly to <code>generativelanguage.googleapis.com</code>) to read merchant names, transactions, amounts, dates, and statement reconciliation details.</li>
         <li>MoneyNorth never scans your photo library in the background and never uploads your ledger database. While the developer operates no server and stores no original images, data processing by Google Gemini is governed by the applicable Google Gemini / AI Studio terms (built-in key vs. user-supplied key).</li>
         <li>If you configure a personal Google AI Studio key subject to free-tier terms, do not submit personal data or sensitive financial statements. Always crop or mask sensitive information (such as full card numbers, account numbers, or government IDs) before scanning.</li>
         <li>Declining voice or AI scans does not restrict manual logging, text quick-logging, or offline QR invoice scanning.</li>
