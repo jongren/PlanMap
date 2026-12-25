@@ -127,9 +127,9 @@ a {
 .nav-links a {
   text-decoration: none;
   color: rgba(255, 255, 255, 0.88);
-  font-size: 0.86rem;
+  font-size: 0.83rem;
   font-weight: 600;
-  padding: 6px 10px;
+  padding: 6px 8px;
   border-radius: 999px;
   white-space: nowrap;
   transition: background 0.18s ease, color 0.18s ease;
@@ -1121,6 +1121,272 @@ a {
   border-radius: 999px;
 }
 
+/* Dedicated Points & Rewards Section */
+.points-philosophy-banner {
+  background: linear-gradient(135deg, #ECFDF5, #F0FDF4);
+  border: 1px solid #A7F3D0;
+  border-radius: var(--radius-lg);
+  padding: 24px 28px;
+  margin-bottom: 32px;
+  display: grid;
+  grid-template-columns: 1.4fr 0.6fr;
+  gap: 24px;
+  align-items: center;
+  box-shadow: var(--shadow-sm);
+}
+
+.points-philosophy-banner h3 {
+  margin: 0 0 8px;
+  color: #065F46;
+  font-size: 1.22rem;
+}
+
+.points-philosophy-banner p {
+  margin: 0;
+  color: #064E3B;
+  font-size: 0.94rem;
+}
+
+.points-policy-pills {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.points-policy-pill {
+  background: #FFFFFF;
+  border: 1px solid #6EE7B7;
+  color: #065F46;
+  font-size: 0.84rem;
+  font-weight: 700;
+  padding: 8px 14px;
+  border-radius: 12px;
+}
+
+.points-two-col {
+  display: grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  gap: 26px;
+  margin-bottom: 30px;
+  align-items: start;
+}
+
+.points-box {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 26px 24px;
+  box-shadow: var(--shadow-sm);
+}
+
+.points-box h3 {
+  margin: 0 0 6px;
+  font-size: 1.2rem;
+  color: var(--navy-900);
+}
+
+.points-box-sub {
+  margin: 0 0 16px;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.points-table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.points-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.89rem;
+  background: #FFFFFF;
+}
+
+.points-table th,
+.points-table td {
+  text-align: left;
+  padding: 11px 13px;
+  border-bottom: 1px solid #EEF2F7;
+  vertical-align: top;
+}
+
+.points-table th {
+  background: #F8FAFC;
+  color: var(--navy-900);
+  font-weight: 800;
+  font-size: 0.83rem;
+  white-space: nowrap;
+}
+
+.points-table tr:last-child td {
+  border-bottom: none;
+}
+
+.pts-badge {
+  display: inline-block;
+  font-weight: 800;
+  font-size: 0.82rem;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: var(--gold-soft);
+  color: #92400E;
+  white-space: nowrap;
+}
+
+.pts-badge.emerald {
+  background: var(--emerald-soft);
+  color: #065F46;
+}
+
+.pts-badge.navy {
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+
+.points-rules-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.points-rule-mini {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 15px 16px;
+}
+
+.points-rule-mini h4 {
+  margin: 0 0 6px;
+  font-size: 0.96rem;
+  color: var(--navy-900);
+}
+
+.points-rule-mini p {
+  margin: 0;
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+  line-height: 1.56;
+}
+
+.scenario-540-card {
+  background: linear-gradient(155deg, var(--navy-950), var(--navy-900));
+  color: #FFFFFF;
+  border-radius: var(--radius-lg);
+  padding: 28px 30px;
+  margin-bottom: 30px;
+  border: 1px solid rgba(251, 191, 36, 0.35);
+  box-shadow: var(--shadow-md);
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: 26px;
+  align-items: center;
+}
+
+.scenario-540-card h3 {
+  margin: 0 0 10px;
+  font-size: 1.3rem;
+  color: #FDE68A;
+}
+
+.scenario-540-card p {
+  margin: 0 0 14px;
+  font-size: 0.93rem;
+  color: rgba(226, 232, 240, 0.92);
+}
+
+.scenario-math-pills {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.scenario-math-pill {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 12px;
+  padding: 10px 13px;
+  font-size: 0.86rem;
+}
+
+.scenario-math-pill strong {
+  display: block;
+  color: #6EE7B7;
+  font-size: 1rem;
+  margin-bottom: 2px;
+}
+
+.scenario-redeem-box {
+  background: rgba(255, 255, 255, 0.09);
+  border: 1px solid rgba(251, 191, 36, 0.42);
+  border-radius: 18px;
+  padding: 20px 22px;
+}
+
+.scenario-redeem-box h4 {
+  margin: 0 0 10px;
+  color: #FDE68A;
+  font-size: 1.02rem;
+}
+
+.scenario-redeem-box ul {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 0.88rem;
+  color: #F8FAFC;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.trial-compare-box {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 26px 24px;
+  box-shadow: var(--shadow-sm);
+}
+
+.trial-compare-box h3 {
+  margin: 0 0 8px;
+  font-size: 1.2rem;
+  color: var(--navy-900);
+}
+
+.example-walkthrough-banner {
+  background: #FFFFFF;
+  border: 1px solid var(--primary-border);
+  border-radius: var(--radius-lg);
+  padding: 24px 28px;
+  margin-bottom: 34px;
+  box-shadow: var(--shadow-sm);
+}
+
+.example-walkthrough-banner h3 {
+  margin: 0 0 8px;
+  font-size: 1.18rem;
+  color: var(--navy-900);
+}
+
+.example-walkthrough-banner p {
+  margin: 0;
+  font-size: 0.94rem;
+  color: var(--text-secondary);
+}
+
+.lang-notice-strip {
+  margin-top: 14px;
+  font-size: 0.83rem;
+  color: #CBD5E1;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  padding: 10px 14px;
+}
+
 /* FAQ Accordion */
 .faq-list {
   max-width: 860px;
@@ -1315,7 +1581,10 @@ a {
   .split-showcase,
   .oracle-grid,
   .tut-panel.active,
-  .points-callout {
+  .points-callout,
+  .points-philosophy-banner,
+  .points-two-col,
+  .scenario-540-card {
     grid-template-columns: 1fr;
   }
 
@@ -1368,7 +1637,9 @@ a {
   .family-bento,
   .tut-visuals,
   .gesture-grid,
-  .footer-grid {
+  .footer-grid,
+  .points-rules-grid,
+  .scenario-math-pills {
     grid-template-columns: 1fr;
   }
 

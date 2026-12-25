@@ -1,35 +1,143 @@
 {
   "masterLocale": "zh-TW",
-  "status": "master-approved",
+  "launchWave": "TW-Wave-1",
+  "status": "tw-wave1-active-overseas-drafts-preserved",
+  "notes": "Taiwan Wave 1 launches zh-TW app UI + bilingual zh-TW/en official website. All 12 Google Play locale drafts are preserved below; overseas markets remain closed until Phase 2 full UI string externalization and multi-home-currency decimal-comma sign-off.",
   "plannedMarketLocales": [
     {
       "code": "zh-TW",
-      "label": "繁體中文",
+      "label": "繁體中文（台灣）",
       "appName": "錢圖 MoneyNorth",
       "storeTitle": "錢圖 MoneyNorth：記帳、預算與存錢計畫",
       "subtitle": "首頁看錢圖，內頁看前途。",
-      "ready": true
+      "heroShotTagline": "首頁看錢圖，內頁看前途。",
+      "shortDescription": "預留卡費和存款目標，一眼看懂今天能安心花多少。常用支出點一下就記好，不用綁網銀。",
+      "websiteReady": true,
+      "appUiReady": true,
+      "storeOpen": true
     },
     {
-      "code": "en",
-      "label": "English",
+      "code": "en-US",
+      "label": "English (United States)",
       "appName": "MoneyNorth",
       "storeTitle": "MoneyNorth: Budget Planner",
       "subtitle": "Give your money direction.",
       "bannerTagline": "Smarter spending starts here.",
       "heroShotTagline": "See beyond your balance.",
       "shortDescription": "Track expenses, see what you can spend today, and save for what’s next.",
-      "ready": true
+      "websiteReady": true,
+      "appUiReady": false,
+      "storeOpen": false
     },
-    { "code": "ja-JP", "label": "日本語", "appName": "銭図 MoneyNorth", "ready": false },
-    { "code": "ko-KR", "label": "한국어", "appName": "돈지도 MoneyNorth", "ready": false },
-    { "code": "zh-CN", "label": "简体中文", "appName": "钱图 MoneyNorth", "ready": false },
-    { "code": "es", "label": "Español", "appName": "MoneyNorth", "ready": false },
-    { "code": "de", "label": "Deutsch", "appName": "MoneyNorth", "ready": false },
-    { "code": "fr", "label": "Français", "appName": "MoneyNorth", "ready": false },
-    { "code": "pt-BR", "label": "Português (Brasil)", "appName": "MoneyNorth", "ready": false },
-    { "code": "id", "label": "Bahasa Indonesia", "appName": "MoneyNorth", "ready": false },
-    { "code": "th", "label": "ไทย", "appName": "MoneyNorth", "ready": false },
-    { "code": "vi", "label": "Tiếng Việt", "appName": "MoneyNorth", "ready": false }
+    {
+      "code": "de-DE",
+      "label": "Deutsch (Deutschland)",
+      "appName": "MoneyNorth",
+      "storeTitle": "MoneyNorth: Haushaltsbuch",
+      "heroShotTagline": "Was bleibt dir heute?",
+      "shortDescription": "Behalte Ausgaben im Blick und sieh, wie viel dir heute noch bleibt.",
+      "websiteReady": false,
+      "appUiReady": false,
+      "storeOpen": false
+    },
+    {
+      "code": "es-419",
+      "label": "Español (Latinoamérica)",
+      "appName": "MoneyNorth",
+      "storeTitle": "MoneyNorth: Gastos y ahorro",
+      "heroShotTagline": "¿Cuánto puedes gastar hoy?",
+      "shortDescription": "Registra tus gastos y descubre cuánto puedes gastar hoy sin tocar tus ahorros.",
+      "websiteReady": false,
+      "appUiReady": false,
+      "storeOpen": false
+    },
+    {
+      "code": "es-ES",
+      "label": "Español (España)",
+      "appName": "MoneyNorth",
+      "storeTitle": "MoneyNorth: Control de gastos",
+      "heroShotTagline": "¿Cuánto te queda hoy?",
+      "shortDescription": "Apunta tus gastos, reserva para los recibos y descubre cuánto te queda hoy.",
+      "websiteReady": false,
+      "appUiReady": false,
+      "storeOpen": false
+    },
+    {
+      "code": "fr-FR",
+      "label": "Français (France)",
+      "appName": "MoneyNorth",
+      "storeTitle": "MoneyNorth : Budget et épargne",
+      "heroShotTagline": "Combien vous reste-t-il ?",
+      "shortDescription": "Suivez vos dépenses et voyez combien vous pouvez dépenser aujourd’hui.",
+      "websiteReady": false,
+      "appUiReady": false,
+      "storeOpen": false
+    },
+    {
+      "code": "it-IT",
+      "label": "Italiano (Italia)",
+      "appName": "MoneyNorth",
+      "storeTitle": "MoneyNorth: Spese e risparmi",
+      "heroShotTagline": "Quanto puoi spendere oggi?",
+      "shortDescription": "Tieni traccia delle spese e scopri quanto puoi spendere oggi.",
+      "websiteReady": false,
+      "appUiReady": false,
+      "storeOpen": false
+    },
+    {
+      "code": "ja-JP",
+      "label": "日本語",
+      "appName": "銭図 MoneyNorth",
+      "storeTitle": "銭図 MoneyNorth：家計簿・予算管理",
+      "heroShotTagline": "今日使えるお金が、ひと目で。",
+      "shortDescription": "毎日の支出をかんたんに記録。カードの支払いや貯金を考慮して、今日使える金額の目安がわかります。",
+      "websiteReady": false,
+      "appUiReady": false,
+      "storeOpen": false
+    },
+    {
+      "code": "ko-KR",
+      "label": "한국어",
+      "appName": "돈지도 MoneyNorth",
+      "storeTitle": "돈지도 MoneyNorth: 가계부와 예산",
+      "heroShotTagline": "오늘 쓸 수 있는 돈을 한눈에",
+      "shortDescription": "카드 대금과 저축할 돈을 따로 계산해 오늘 쓸 수 있는 금액을 한눈에 확인하세요.",
+      "websiteReady": false,
+      "appUiReady": false,
+      "storeOpen": false
+    },
+    {
+      "code": "pt-BR",
+      "label": "Português (Brasil)",
+      "appName": "MoneyNorth",
+      "storeTitle": "MoneyNorth: Controle de gastos",
+      "heroShotTagline": "Quanto dá para gastar hoje?",
+      "shortDescription": "Registre seus gastos e veja quanto pode gastar hoje sem mexer na reserva.",
+      "websiteReady": false,
+      "appUiReady": false,
+      "storeOpen": false
+    },
+    {
+      "code": "zh-CN",
+      "label": "简体中文",
+      "appName": "钱图 MoneyNorth",
+      "storeTitle": "钱图 MoneyNorth：记账、预算与存钱计划",
+      "heroShotTagline": "今天还能花多少？",
+      "shortDescription": "记录日常开销，预留信用卡还款和储蓄，看看今天还能花多少。",
+      "websiteReady": false,
+      "appUiReady": false,
+      "storeOpen": false
+    },
+    {
+      "code": "zh-HK",
+      "label": "繁體中文（香港）",
+      "appName": "錢圖 MoneyNorth",
+      "storeTitle": "錢圖 MoneyNorth：記帳、預算與儲蓄",
+      "heroShotTagline": "今日仲可以用幾多？",
+      "shortDescription": "記低日常開支，預留信用卡還款同儲蓄，一眼睇清今日仲可以用幾多。",
+      "websiteReady": false,
+      "appUiReady": false,
+      "storeOpen": false
+    }
   ]
 }
