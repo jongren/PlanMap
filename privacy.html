@@ -193,28 +193,28 @@
       <p class="meta">Last Updated: December 25, 2026 | Package Name: <code>com.jongren.planmap</code></p>
 
       <div class="highlight">
-        <strong>Core Commitment:</strong> PlanMap is built on a <strong>Local-First architecture</strong> with <strong>zero developer-operated backend servers</strong>. We do not collect, sell, rent, or use your financial records for advertising or behavioral profiling.
+        <strong>Core Commitment:</strong> Money Map (PlanMap) is built on a <strong>Local-First architecture</strong> with <strong>zero developer-operated backend servers</strong>. We do not collect, sell, rent, or use your financial records for advertising or behavioral profiling.
       </div>
 
       <h3>1. Local On-Device Storage</h3>
       <ul>
         <li>All accounts, transactions, categories, budgets, sinking fund goals, recurring bills, and preferences are stored locally on your device.</li>
-        <li>Optional biometric/screen lock authentication is handled strictly by Android BiometricPrompt and AndroidKeyStore on-device. PlanMap never accesses your biometric data or device PIN.</li>
+        <li>Optional biometric/screen lock authentication is handled strictly by Android BiometricPrompt and AndroidKeyStore on-device. Money Map never accesses your biometric data or device PIN.</li>
       </ul>
 
       <h3>2. Optional Google Drive Backup &amp; Google Sheets Export</h3>
       <ul>
-        <li>Only when you explicitly link your Google account for backup sync or spreadsheet export does PlanMap request the minimal non-sensitive scope: <code>https://www.googleapis.com/auth/drive.file</code>.</li>
-        <li>This scope grants access <strong>exclusively to files and folders created by PlanMap itself</strong> (e.g., <code>/錢圖_PlanMap_帳本資料庫/</code>). PlanMap cannot view, list, or modify any other files in your Google Drive.</li>
+        <li>Only when you explicitly link your Google account for backup sync or spreadsheet export does Money Map request the minimal non-sensitive scope: <code>https://www.googleapis.com/auth/drive.file</code>.</li>
+        <li>This scope grants access <strong>exclusively to files and folders created by Money Map itself</strong> (e.g., <code>/錢圖_PlanMap_帳本資料庫/</code>). Money Map cannot view, list, or modify any other files in your Google Drive.</li>
         <li>Backup snapshots (<code>.pmbackup</code>) and sync deltas (<code>.pmdelta</code>) are end-to-end encrypted on your device using <strong>PBKDF2 + AES-256-GCM</strong> with your chosen passphrase before upload.</li>
-        <li><strong>Google API Limited Use Disclosure:</strong> PlanMap's use and transfer to any other app of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements.</li>
+        <li><strong>Google API Limited Use Disclosure:</strong> Money Map's use and transfer to any other app of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements.</li>
       </ul>
 
       <h3>3. Optional AI Receipt &amp; Statement Image Parsing</h3>
       <ul>
-        <li>PlanMap offers optional AI receipt splitting and credit card e-statement reconciliation. Before first use, PlanMap presents an in-app disclosure and requests your explicit consent.</li>
+        <li>Money Map offers optional AI receipt splitting and credit card e-statement reconciliation. Before first use, Money Map presents an in-app disclosure and requests your explicit consent.</li>
         <li>Only when you select an image and initiate AI parsing is that single resized image transmitted over <strong>HTTPS/TLS</strong> to <strong>Google Gemini API (<code>generativelanguage.googleapis.com</code>)</strong> solely to extract line items, amounts, and dates.</li>
-        <li>PlanMap never scans your photo library in the background and never uploads your ledger database to AI services. Parsed results are returned directly to your device; PlanMap does not store your images on any developer server.</li>
+        <li>Money Map never scans your photo library in the background and never uploads your ledger database to AI services. Parsed results are returned directly to your device; Money Map does not store your images on any developer server.</li>
         <li>If you optionally supply your own free-tier Google AI Studio API key, requests are also subject to Google AI Studio's free-tier terms. We recommend masking sensitive information (such as full credit card numbers) before submitting screenshots.</li>
         <li>Declining AI image parsing does not restrict manual logging, voice quick-logging, or offline invoice QR scanning.</li>
       </ul>
@@ -222,13 +222,13 @@
       <h3>4. Exchange Rates &amp; Google Play Billing</h3>
       <ul>
         <li>Optional exchange rate refreshes query public FX endpoints with no personal identifiers or ledger data attached.</li>
-        <li>Pro subscriptions and lifetime purchases are processed exclusively through <strong>Google Play Billing</strong>; PlanMap never sees or stores payment card details.</li>
+        <li>Pro subscriptions and lifetime purchases are processed exclusively through <strong>Google Play Billing</strong>; Money Map never sees or stores payment card details.</li>
       </ul>
 
       <h3>5. Data Deletion &amp; Control</h3>
       <ul>
-        <li><strong>Local Data:</strong> Clear app storage in Android Settings or uninstall PlanMap to permanently erase all local records.</li>
-        <li><strong>Cloud Data:</strong> Unlink your Google account inside PlanMap and delete the PlanMap folder in your personal Google Drive (or revoke access in your Google Account security settings).</li>
+        <li><strong>Local Data:</strong> Clear app storage in Android Settings or uninstall Money Map to permanently erase all local records.</li>
+        <li><strong>Cloud Data:</strong> Unlink your Google account inside Money Map and delete the PlanMap folder in your personal Google Drive (or revoke access in your Google Account security settings).</li>
       </ul>
 
       <h3>6. Contact</h3>
