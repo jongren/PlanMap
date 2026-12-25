@@ -926,7 +926,8 @@
               <li><strong>無數量限制</strong>的三態築夢存錢計畫（突破 2 個目標上限）</li>
               <li><strong>跨期消費圓環分析（除本月外，另含近 3、6、12 個月比較）</strong></li>
               <li><strong>內建收據＆卡費 AI 辨識升級每月 100 次</strong>（搭配積分最高可達每月 170 次）</li>
-              <li>選用<strong>個人 Google AI 金鑰</strong>（開啟後優先使用你的金鑰；App 本機設每日 50 次／每月 500 次使用上限，費用與配額依你的 Google 帳戶設定）</li>
+              <li><strong>🛡️ 商業付費級 AI 隱私通道：</strong>內建 AI 採用 Google 付費服務層級（Paid Services），依 Google 付費條款<strong>收據與帳單影像不會被用於訓練 AI 模型或人工標註</strong>（優於自行申請未綁定計費的免費層級個人金鑰）</li>
+              <li>選用<strong>個人 Google AI 金鑰</strong>（開啟後優先使用你的金鑰；App 本機設每日 50 次／每月 500 次使用上限，若為免費層級個人金鑰依 Google 條款可能被用於模型訓練）</li>
               <li><strong>不限次數、不加署名</strong>匯出 LINE 對帳長圖、離線 <code>.xlsx</code> 與 Google 試算表</li>
             </ul>
           </div>
@@ -942,7 +943,7 @@
             <ul class="price-list">
               <li>一次解鎖無限使用中帳戶、無限築夢計畫與近 3／6／12 個月消費分析</li>
               <li>解鎖無限次無署名 LINE 對帳長圖、離線 Excel 與 Google 試算表匯出</li>
-              <li>享有每月 100 次內建雲端 AI 收據／帳單辨識額度（可搭配積分加兌擴充包）</li>
+              <li>享有每月 100 次內建<strong>商業付費層級 AI 辨識額度（上傳影像不作為 AI 模型訓練資料）</strong>，可搭配積分加兌擴充包</li>
               <li>支援選用個人 Google AI 金鑰（開啟後優先使用個人金鑰，清除即回內建額度，含每日 50 次／每月 500 次使用上限）</li>
               <li>換機登入同一 Google Play 帳號即可恢復購買權益</li>
             </ul>
@@ -969,7 +970,7 @@
             <span class="faq-icon">＋</span>
           </button>
           <div class="faq-answer">
-            <strong>不會。</strong>《錢圖 MoneyNorth》沒有自建任何帳務後端伺服器，也不要求連結網路銀行帳密。帳本預設保存在您裝置的私密空間（依您裝置設定可能納入 Android 系統自動備份）；開啟個人 Google Drive 備份時，<code>.pmbackup</code> 快照在離開裝置前即以您設定的密碼透過 <strong>PBKDF2 + AES-256-GCM</strong> 加密，並僅使用 <code>drive.file</code> 權限（涵蓋本 App 建立或您明確授權的檔案；註：您主動匯出供閱讀分享的 Google 試算表報表為可直接閱讀格式，不套用備份密碼）。若選用雲端 AI 辨識，您選擇的圖片副本會傳送至 Google 處理，並由 Firebase App Check 與 Google Play Integrity 處理完整性驗證權杖以防止濫用。詳見<a href="privacy.html" style="color: var(--primary); font-weight: 700;">隱私權政策</a>。
+            <strong>不會。</strong>《錢圖 MoneyNorth》沒有自建任何帳務後端伺服器，也不要求連結網路銀行帳密。帳本預設保存在您裝置的私密空間（依您裝置設定可能納入 Android 系統自動備份）；開啟個人 Google Drive 備份時，<code>.pmbackup</code> 快照在離開裝置前即以您設定的密碼透過 <strong>PBKDF2 + AES-256-GCM</strong> 加密，並僅使用 <code>drive.file</code> 權限（涵蓋本 App 建立或您明確授權的檔案；註：您主動匯出供閱讀分享的 Google 試算表報表為可直接閱讀格式，不套用備份密碼）。若選用<strong>內建雲端 AI 辨識</strong>，我們採用 Google <strong>商業付費服務層級（Paid Services）</strong>通道，依 Google 付費條款<strong>您的收據與帳單影像不會被用於訓練 AI 模型或人工標註</strong>（若您自行改填免費層級的個人 Google AI 金鑰，則依 Google 免費版條款內容可能被用於模型訓練），並由 Firebase App Check 與 Google Play Integrity 處理完整性驗證權杖以防止濫用。詳見<a href="privacy.html" style="color: var(--primary); font-weight: 700;">隱私權政策</a>。
           </div>
         </div>
 
