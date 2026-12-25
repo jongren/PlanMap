@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>錢圖 PlanMap — 看見安心可花額度與理財前途的單頁全景駕駛艙｜官方特色與圖文教學</title>
+  <meta name="description" content="告別事後懊悔的傳統流水帳！《錢圖 PlanMap》幫你秒答人生三個理財問題：現在還能安心花多少？距離理想生活多遠？這個月有沒有比上個月更好？支援 0.9 秒快記、長句語音、Wear OS 手錶、離線信用卡對帳核銷與獨家「前途理財命盤」。" />
+  <meta property="og:title" content="錢圖 PlanMap — 首頁看錢圖，內頁看前途｜官方特色與操作教學" />
+  <meta property="og:description" content="零廣告、免連銀行帳密、零跳頁單頁全景理財駕駛艙。0.9 秒快記、手錶語音秒記、三態築夢計畫、週期帳單＆信用卡對帳核銷、互動消費分析與前途理財命盤。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/img/logo-512.png" />
+  <link rel="icon" type="image/png" href="assets/img/logo-512.png" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+  <!-- Sticky Top Navigation -->
+  <nav class="site-nav" aria-label="主導覽列">
+    <div class="nav-inner">
+      <a class="brand-link" href="#top">
+        <img class="brand-logo" src="assets/img/logo-512.png" alt="錢圖 PlanMap 圖標" />
+        <span>
+          錢圖 PlanMap
+          <span class="brand-sub">首頁看錢圖・內頁看前途</span>
+        </span>
+      </a>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="展開選單" aria-expanded="false">☰ 選單</button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#three-questions">三大解答</a>
+        <a href="#fast-log">極速記帳＆手錶</a>
+        <a href="#oracle-analytics">前途命盤＆分析</a>
+        <a href="#bills-cards">週期帳＆核銷</a>
+        <a href="#tutorials">圖文教學</a>
+        <a href="#gestures">必學手勢</a>
+        <a href="#pricing">方案＆積分</a>
+        <a href="privacy.html">隱私權</a>
+      </div>
+
+      <div class="nav-actions">
+        <a class="lang-pill" href="en.html" style="text-decoration: none;" title="Switch to English (US)">🇺🇸 English</a>
+        <a class="nav-cta" href="#tutorials">📖 看操作教學</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow-badge">🧭 零跳頁單頁全景理財駕駛艙 · Android / 摺疊機 / 平板 / Wear OS</div>
+        <h1>
+          別再記「錢花去哪」的事後帳。<br />
+          一眼看清<span class="accent-mint">現在能安心花多少</span>，<br />
+          掌握你的<span class="accent-gold">錢圖與前途</span>。
+        </h1>
+        <p class="hero-lead">
+          多數人放棄記帳，是因為「事後流水帳沒意義、操作麻煩還要學」。<strong>《錢圖 PlanMap》</strong>把繁瑣會計變成直覺導航：自動隔離儲蓄金庫與待繳卡費、0.9 秒快記與手錶抬腕語音秒記、離線預警扣款戶餘額不足，更用獨家<strong>「🧭 前途理財命盤」</strong>把真實消費數據化為每日財運指引與止血處方。
+        </p>
+
+        <div class="hero-pills">
+          <span class="hero-pill">⚡ 0.9 秒快記・長句語音連記</span>
+          <span class="hero-pill">⌚ Wear OS 抬腕看餘額＆秒記</span>
+          <span class="hero-pill">🔒 免連銀行帳密・零廣告不賣個資</span>
+          <span class="hero-pill">🧭 日／週／月前途理財命盤</span>
+          <span class="hero-pill">🪙 打卡積分免費換 AI ＆ Pro 體驗</span>
+        </div>
+
+        <div class="hero-ctas">
+          <a class="btn-primary" href="#tutorials">🚀 5 分鐘圖文上手教學</a>
+          <a class="btn-secondary" href="#three-questions">💡 為什麼錢圖不一樣？</a>
+        </div>
+
+        <div class="hero-trust-note">
+          <span>✓ Local-First 本機優先加密</span>
+          <span>✓ 支援 Financisto 與主流 CSV 無損搬家</span>
+          <span>✓ 點擊頁面任一實機截圖皆可放大檢視</span>
+        </div>
+      </div>
+
+      <!-- Multi-Device Real Emulator Stage -->
+      <div class="hero-stage">
+        <div class="device-phone zoomable" data-caption="手機首頁駕駛艙：頂部一眼看清本月安心可支配餘額、今日配速水位條 ▲ 與扣款戶餘額不足預警">
+          <img src="assets/img/screens/phone_home_safe_to_spend.png" alt="錢圖 PlanMap 手機首頁安心可支配餘額實機畫面" />
+        </div>
+
+        <div class="hero-stage-right">
+          <div class="device-tablet zoomable" data-caption="平板橫向大螢幕駕駛艙：左欄看安心可支配餘額與築夢進度，右欄常駐扣款提醒、常用帳戶與智慧快記">
+            <img src="assets/img/screens/tablet_3pane_cockpit.png" alt="錢圖 PlanMap 平板橫向大螢幕理財駕駛艙實機畫面" />
+          </div>
+
+          <div class="watch-card-row zoomable" data-caption="Wear OS 智慧手錶：買咖啡拿東西不方便掏手機？抬腕即看本月安心可花額度，點膠囊或開口說一句話立即入帳！">
+            <div class="device-watch">
+              <img src="assets/img/screens/wear_wrist_cockpit.png" alt="錢圖 PlanMap Wear OS 手錶抬腕秒記實機畫面" />
+            </div>
+            <div class="watch-caption">
+              <h4>⌚ 手錶也能秒看秒記</h4>
+              <p>雙手提重物或結帳排隊不方便拿手機？抬起手腕即看「安心可花額度」，點膠囊或語音說「早餐 65，拿鐵 55」秒速入帳！</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Section 1: The 3 Core Life Questions -->
+  <section class="section" id="three-questions">
+    <div class="container">
+      <div class="manifesto-banner">
+        <div class="manifesto-quote">
+          💬 <strong>開發者的初衷：</strong>「傳統記帳都在記錄『已經花掉的錢』，月底看到透支除了懊悔毫無幫助。承襲國際主動預算理財精神，但拿掉複雜難學的規則與昂貴年費——<strong>錢圖只幫你秒答人生最重要的三個金錢問題。</strong>」
+        </div>
+        <div class="vs-chip">零學習門檻 · 零廣告干擾<br />年費不到國際預算軟體 1/10</div>
+      </div>
+
+      <div class="section-header">
+        <span class="section-tag">Core Philosophy</span>
+        <h2>打開錢圖，3 秒回答你最在意的 3 個問題</h2>
+        <p>不用懂會計科目、不用花時間對發票流水帳，讓每一塊錢在花出去前就有清楚的位置。</p>
+      </div>
+
+      <div class="questions-grid">
+        <!-- Question 1 -->
+        <article class="question-card">
+          <div>
+            <span class="q-number">問題 01 · 當下安心感</span>
+            <h3>「我現在還可以安心花多少錢？」</h3>
+            <p>看到銀行總存款以為很有錢，月底卡費與房貸一扣才發現透支？錢圖用<strong>「三池防錯覺隔離」</strong>幫你算出真正能花的安全額度。</p>
+            <ul class="feature-bullets">
+              <li><strong>三池自動隔離：</strong>信用卡刷卡當下立即預扣、儲蓄金庫 100% 隱藏隔離，首頁絕不產生有錢錯覺。</li>
+              <li><strong>時間配速水位條 ▲：</strong>一眼對照今日進度與剩餘預算，立即算出「今日可花 $1,525」。</li>
+              <li><strong>7 日採買彈性帶：</strong>月初去超市買齊一週食材不會誤亮紅燈罵你超支，貼近真實生活節奏。</li>
+            </ul>
+          </div>
+          <div class="q-screen-preview zoomable" data-caption="主卡第 2 頁「當月逐日走勢」：固定帳單月初自動預扣不跳水，7 日彈性帶平滑吸收整週買菜支出">
+            <div class="device-phone">
+              <img src="assets/img/screens/phone_hero_daily_curve.png" alt="當月逐日走勢與時間配速圖" loading="lazy" />
+            </div>
+          </div>
+        </article>
+
+        <!-- Question 2 -->
+        <article class="question-card">
+          <div>
+            <span class="q-number">問題 02 · 預算與築夢計畫</span>
+            <h3>「我距離想要的生活還有多遠？」</h3>
+            <p>大多數人從沒做過理財規劃，因為傳統預算表太難設。錢圖把「存錢目標」與「未來續航」變成看得見的風景。</p>
+            <ul class="feature-bullets">
+              <li><strong>三態築夢資金池：</strong>支援「定期達標（出國旅遊自動倒推月撥額）」、「固定提撥（長期存股）」與「水位補滿（機車保養緊急金）」。</li>
+              <li><strong>真實存款檢核燈：</strong>自動核對虛擬築夢總額不超過綁定存款，杜絕紙上富貴。</li>
+              <li><strong>1～12 個月存款續航推演：</strong>按目前花費速度推演未來一年存款走向與 0 元警戒線。</li>
+            </ul>
+          </div>
+          <div class="q-screen-preview zoomable" data-caption="內頁「存款續航推演」：動態推算未來 1～12 個月可用存款斜率，原地鉛筆按鈕隨時微調月預算">
+            <div class="device-phone">
+              <img src="assets/img/screens/phone_runway_projection.png" alt="1至12個月存款續航推演圖" loading="lazy" />
+            </div>
+          </div>
+        </article>
+
+        <!-- Question 3 -->
+        <article class="question-card">
+          <div>
+            <span class="q-number">問題 03 · 成長與改變</span>
+            <h3>「我這個月有沒有比上個月過得更好？」</h3>
+            <p>記帳最大的成就感來自看見自己越來越好！首頁與內頁雙軌對照，抓出漏財黑洞並給予滿滿正向激勵。</p>
+            <ul class="feature-bullets">
+              <li><strong>近 6 / 12 月收支結餘對比：</strong>主卡右滑即看每月收入、支出與月均存下金額（當月進行中不拉低月均）。</li>
+              <li><strong>互動消費圓環＋排除固定大額：</strong>一鍵濾除房貸房租，看清外食、網購等真正可改善的消費比例。</li>
+              <li><strong>前途理財命盤＆零消費打卡：</strong>每日財運宜忌指引＋沒花錢也能打卡領積分！</li>
+            </ul>
+          </div>
+          <div class="q-screen-preview zoomable" data-caption="主卡第 3 頁「近 6/12 月收支結餘對比」：一眼看見每月淨結餘穩步成長">
+            <div class="device-phone">
+              <img src="assets/img/screens/phone_hero_6m_cashflow.png" alt="近6個月與12個月收支結餘對比圖" loading="lazy" />
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Ultra-Fast Painless Logging + Wear OS -->
+  <section class="section section-alt" id="fast-log">
+    <div class="container split-showcase">
+      <div>
+        <span class="section-tag">Zero-Friction Logging</span>
+        <h2>解決最大痛點：快到像沒在記帳，連拿手機都不必</h2>
+        <p style="color: var(--text-secondary); margin-bottom: 24px;">
+          傳統記帳要「開 App ➔ 選分類 ➔ 打金額 ➔ 選帳戶 ➔ 按儲存」連跳五頁。在錢圖，所有日常記帳都在同一個畫面或手腕上瞬間完成：
+        </p>
+
+        <div class="method-cards">
+          <div class="method-card">
+            <div class="method-icon">⚡</div>
+            <h4>0.9 秒時段智慧快記膠囊</h4>
+            <p>依早安、午間、晚間時段自動浮現常用消費膠囊，記個幾次就懂你的習慣；長按膠囊即可原地改金額與扣款帳戶。</p>
+          </div>
+
+          <div class="method-card">
+            <div class="method-icon">🎙️</div>
+            <h4>長句語音／文字多筆連記</h4>
+            <p>直接說或輸入<strong>「早餐蛋餅 55，冰拿鐵 65 行動電子支付」</strong>，自動拆成多筆並對應付款帳戶與對象，同日同金額還會貼心防重複！</p>
+          </div>
+
+          <div class="method-card">
+            <div class="method-icon">🧾</div>
+            <h4>台灣發票雙 QR ＆ AI 截圖拆單</h4>
+            <p>內建離線電子發票雙 QR 解碼（防亂碼免綁載具帳密），收據或網購截圖交給 AI 秒拆明細，工作台更內建<strong>計算機</strong>隨按隨算。</p>
+          </div>
+
+          <div class="method-card">
+            <div class="method-icon">🤝</div>
+            <h4>合買代墊嚴格會計隔離</h4>
+            <p>聚餐或量販店合買點頭像秒分攤！幫朋友代墊的錢自動進<strong>「待收代墊款」</strong>絕不污染個人月預算，收到錢一鍵沖銷不虛增收入。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="dual-phone-duo">
+        <div class="zoomable" data-caption="秒速快記抽屜：一句話同時記多筆（含付款帳戶與對象），並自動偵測當日疑似重複金額">
+          <div class="device-phone">
+            <img src="assets/img/screens/phone_quick_log_and_voice.png" alt="單句語音多筆連記與智慧快記膠囊畫面" loading="lazy" />
+          </div>
+          <div class="screen-caption">▲ 單句語音／文字多筆連記</div>
+        </div>
+
+        <div class="zoomable" data-caption="同屏拆單與內建計算機工作台：右上角一鍵呼叫計算機，合買代墊與個人預算自動隔離">
+          <div class="device-phone">
+            <img src="assets/img/screens/phone_ai_split_cobuy.png" alt="AI截圖同屏拆單與內建計算機工作台" loading="lazy" />
+          </div>
+          <div class="screen-caption">▲ 同屏拆單 ＋ 內建計算機</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Flagship Fortune Oracle & Spending Analytics -->
+  <section class="section section-dark" id="oracle-analytics">
+    <div class="container oracle-grid">
+      <div class="oracle-phones">
+        <div class="zoomable" data-caption="靈魂招牌「前途理財命盤」：依真實消費時段與配速推算今日財運、本週財勢、本月命盤與今日宜忌，還能分享無金額隱私外洩的財運籤">
+          <div class="device-phone">
+            <img src="assets/img/screens/phone_fortune_oracle.png" alt="前途理財命盤今日財運宜忌實機畫面" loading="lazy" />
+          </div>
+          <div class="screen-caption">🧭 獨家：前途理財命盤（日／週／月運）</div>
+        </div>
+
+        <div class="zoomable" data-caption="全帳本互動消費圓環分析：母分類自動歸納、點「看細項 ▸」展開子分類，一鍵「排除固定大額」看清真實日常花費">
+          <div class="device-phone">
+            <img src="assets/img/screens/phone_spending_analytics.png" alt="全帳本消費圓環分析與排除固定大額實機畫面" loading="lazy" />
+          </div>
+          <div class="screen-caption">🍩 互動消費圓環 ＋ 排除固定大額</div>
+        </div>
+      </div>
+
+      <div>
+        <span class="section-tag">Flagship Soul Feature</span>
+        <h2>重頭戲：🧭 前途理財命盤 × 消費抓漏剖析</h2>
+        <p style="color: rgba(226, 232, 240, 0.9); margin-bottom: 24px;">
+          星座運勢大家每天愛看愛聊，但往往沒有根據；<strong>《錢圖》用你真實的消費慣性當底盤</strong>，算出比算命師更準、更懂你的「每日財運・本週財勢・本月命盤」！
+        </p>
+
+        <div class="oracle-feature-list">
+          <div class="oracle-card-item">
+            <h3>☀️ 日運・週運・月運 ＆ 科學「今日宜／忌」</h3>
+            <p>系統自動交叉分析你近期的消費時段與剩餘配速——例如發現你常在「週四深夜 22:00 後滑手機網購」，當天就會精準給出<strong>止血忌口提醒與今日守財幸運上限</strong>，把枯燥數字變成每天想打開看的貼心軍師。</p>
+          </div>
+
+          <div class="oracle-card-item">
+            <h3>🍩 錢花去哪了？一鍵「🧹 排除固定大額」＋「✨ 智慧配分類預算」</h3>
+            <p>房貸 2 萬 2 一扣，傳統圓餅圖整顆都被居住吃掉！錢圖支援<strong>一鍵排除固定週期大額帳單</strong>，60+ 子分類自動歸納母分類、點<strong>「看細項 ▸」</strong>秒查子項；沒概念怎麼設分類預算？點一下<strong>「✨ 一鍵智慧配預算」</strong>立即依黃金比例與歷史實績配好各類護欄！</p>
+          </div>
+
+          <div class="oracle-card-item">
+            <h3>🔮 高清深藍金邊「財運靈籤圖卡」分享 ＆ 🌿 零消費打卡</h3>
+            <p>首頁深藍橫幅每天即時透出今日財運星等；點<strong>「🔮 分享財運籤圖」</strong>一鍵生成<strong>自動隱去所有真實存款與金額</strong>的星象靈籤圖卡傳到 LINE / 限動與好友討論！今天沒亂花錢？點<strong>「🌿 零消費 +10」</strong>照樣累積連勝與積分。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Offline Recurring Bills & Credit Card Verification -->
+  <section class="section" id="bills-cards">
+    <div class="container split-showcase">
+      <div>
+        <div class="offline-badge-strip">🛡️ 100% 本機離線運算 · 絕不要求輸入網銀帳號密碼</div>
+        <h2>週期固定帳單 ＆ 信用卡對帳核銷中心</h2>
+        <p style="color: var(--text-secondary); margin-bottom: 22px;">
+          害怕記帳 App 要求綁定網銀帳密有資安風險，卻又常常忘記轉帳補錢或信用卡帳單對不攏？錢圖在<strong>完全離線安全</strong>的前提下，一次解決三大帳務難題：
+        </p>
+
+        <div class="bill-steps">
+          <div class="bill-step">
+            <h4>1️⃣ 固定帳單月初自動預扣，走勢圖絕不「假性崩盤」</h4>
+            <p>房貸、房租、管理費設為每月週期帳後，每月 1 號自動從「安心可支配額度」先行預留（在您點擊核銷前不扣銀行帳面餘額，確保與網銀 100% 一致；核銷後走勢曲線平穩不跳水）。</p>
+          </div>
+
+          <div class="bill-step">
+            <h4>2️⃣ 自動扣款戶「餘額不足提前預警」＋ 免手續費補轉推薦</h4>
+            <p>自動加總同一個扣款銀行戶即將到期的管理費與信用卡自動扣款總額！若餘額不足，首頁立即亮起預警並自動推薦從<strong>「尚有免費跨轉額度的薪資戶（自動倒數剩餘次數）」</strong>一鍵帶入差額轉帳。</p>
+          </div>
+
+          <div class="bill-step">
+            <h4>3️⃣ 信用卡「消費日 ≠ 請款日」差額智慧抓漏（支援 AI 帳單截圖）</h4>
+            <p>月底結帳日前夕刷卡常常下期才請款導致金額對不起來？只要輸入電子帳單金額（或餵給 AI 截圖一鍵對帳），系統自動比對差額並抓出<strong>結帳日前夕疑似晚請款的交易</strong>，一鍵順延下期或補記漏帳！</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="dual-phone-duo">
+        <div class="zoomable" data-caption="週期帳單與信用卡對帳核銷中心：自動檢核自動扣款專戶餘額差額，推薦免手續費薪資戶一鍵補入">
+          <div class="device-phone">
+            <img src="assets/img/screens/phone_recurring_card_verify.png" alt="週期帳單與自動扣款戶餘額不足預警畫面" loading="lazy" />
+          </div>
+          <div class="screen-caption">▲ 扣款戶餘額檢核 ＆ 週期帳核銷</div>
+        </div>
+
+        <div class="zoomable" data-caption="首頁下半部全景：三態築夢卡、早安智慧快記膠囊、合買待收代墊沖銷與手勢流水明細同屏呈現">
+          <div class="device-phone">
+            <img src="assets/img/screens/phone_dreams_and_quick_capsules.png" alt="待收代墊沖銷與近期流水明細畫面" loading="lazy" />
+          </div>
+          <div class="screen-caption">▲ 待收代墊隔離沖銷 ＆ 流水明細</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: Multi-Screen Adaptive Family (Phone, Fold, Tablet Fullscreen, Watch) -->
+  <section class="section section-alt" id="devices">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Adaptive Across Every Screen</span>
+        <h2>手機・摺疊機・平板全螢幕劇院・手錶全家族制霸</h2>
+        <p>針對不同螢幕尺寸量身打造專屬佈局，絕非把手機畫面硬拉放大。</p>
+      </div>
+
+      <div class="family-bento">
+        <div class="family-card">
+          <div class="family-card-head">
+            <h3>📖 摺疊機展開：雙欄避開轉軸並列</h3>
+            <span class="family-badge">Pixel Fold / Galaxy Z Fold</span>
+          </div>
+          <p>展開內螢幕自動切換左右雙欄書本視角：左欄常駐「消費分析圓環＋前途理財命盤＋帳戶總管」，右欄常駐「智慧快記＋流水明細」，免開關抽屜一眼盡覽。</p>
+          <div class="device-fold zoomable" data-caption="Pixel Fold 展開雙欄模式：左看前途消費分析與理財命盤，右看智慧快記與明細">
+            <img src="assets/img/screens/fold_dual_pane_cockpit.png" alt="Pixel Fold 摺疊機雙欄理財駕駛艙畫面" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="family-card">
+          <div class="family-card-head">
+            <h3>🖥️ 平板橫向：大圖「全螢幕劇院」放大檢視</h3>
+            <span class="family-badge">Tablet Landscape Maximize</span>
+          </div>
+          <p>平板除了三欄指揮艙外，橫向檢視續航推演與消費圓環時支援一鍵<strong>「全螢幕放大」</strong>，左圓環右排行並排對照，月底家庭檢討超清楚！</p>
+          <div class="device-tablet zoomable" data-caption="平板橫向全螢幕劇院模式：將全帳本消費圓環與大類細項放到最大，清晰對照每一分錢流向">
+            <img src="assets/img/screens/tablet_fullscreen_analytics.png" alt="平板全螢幕消費分析劇院檢視畫面" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 6: Interactive Step-by-Step Illustrated Tutorials -->
+  <section class="section" id="tutorials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Step-by-Step Tutorial</span>
+        <h2>5 分鐘步步圖解教學：從開箱到精通</h2>
+        <p>點選下方任一主題，跟著實機畫面一步步輕鬆上手（點擊圖片可放大看細節）。</p>
+      </div>
+
+      <div class="tutorial-tabs" role="tablist" aria-label="教學主題切換">
+        <button class="tut-tab-btn active" role="tab" aria-selected="true" data-tab="tut-1">1. 新手開箱＆舊帳無損搬家</button>
+        <button class="tut-tab-btn" role="tab" aria-selected="false" data-tab="tut-2">2. 四種極速記帳＆手錶</button>
+        <button class="tut-tab-btn" role="tab" aria-selected="false" data-tab="tut-3">3. 週期帳單＆信用卡對帳</button>
+        <button class="tut-tab-btn" role="tab" aria-selected="false" data-tab="tut-4">4. 看懂前途命盤＆消費分析</button>
+        <button class="tut-tab-btn" role="tab" aria-selected="false" data-tab="tut-5">5. 家庭分帳報表＆加密備份</button>
+      </div>
+
+      <!-- Tutorial Panel 1 -->
+      <div class="tut-panel active" id="tut-1" role="tabpanel">
+        <div>
+          <div class="tut-steps-list">
+            <div class="tut-step-item">
+              <div class="step-num">1</div>
+              <div>
+                <h4>選擇你的起點：30 秒新手開戶（自動配好分類預算）、舊帳搬家或雲端還原</h4>
+                <p>首次開啟可選「新手 30 秒快速啟動」——<strong>自動建立兩層常用子分類樹，並依黃金比例把月預算自動配給各主分類</strong>（完全沒理財經驗也有預算護欄！）；老手支援 <strong>Financisto (.backup)</strong> 零誤差匯入、<strong>主流記帳 CSV 自動嗅探匯入</strong>，或從 Google Drive 直接還原加密快照。</p>
+              </div>
+            </div>
+            <div class="tut-step-item">
+              <div class="step-num">2</div>
+              <div>
+                <h4>設定三池角色，把「儲蓄金庫」藏起來</h4>
+                <p>將日常現金／薪資活存設為「日常可用」、信用卡設為「信用待繳」、定存與大額儲蓄設為<strong>「儲蓄金庫」</strong>。金庫依然隨時可轉帳選用，但 100% 排除於首頁可支配額度外！</p>
+              </div>
+            </div>
+            <div class="tut-step-item">
+              <div class="step-num">3</div>
+              <div>
+                <h4>跟著「狙擊鏡聚光燈導覽」30 秒逛完四大章節</h4>
+                <p>全畫面半透明聚光燈會精準框出「首頁看錢圖 ➔ 繼續看前途 ➔ 看報表 ➔ 看備份同步」。日後忘記任何手勢，隨時點首頁右上角<strong>「？」</strong>就能重看！</p>
+              </div>
+            </div>
+          </div>
+          <div class="tut-tip-box">
+            💡 <strong>操作核心口訣：</strong>所有日常快記都在首頁零跳頁完成；所有深度分析、命盤、週期帳與帳戶排序都在主卡下方深藍色<strong>「走勢圖與帳戶（看前途）」</strong>橫幅裡！
+          </div>
+        </div>
+
+        <div class="tut-visuals">
+          <div class="zoomable" data-caption="狙擊鏡聚光燈互動教學：精準框出功能位置並可一鍵接續看「前途／報表／備份」導覽">
+            <div class="device-phone">
+              <img src="assets/img/screens/phone_spotlight_guide.png" alt="狙擊鏡聚光燈導覽實機畫面" loading="lazy" />
+            </div>
+            <div class="screen-caption">▲ 狙擊鏡聚光燈導覽（右上角 ？ 隨時重看）</div>
+          </div>
+          <div class="zoomable" data-caption="首頁頂部狀態一目了然：打卡積分列、安心可支配主卡、扣款預警與底部雙按鈕常駐列">
+            <div class="device-phone">
+              <img src="assets/img/screens/phone_home_safe_to_spend.png" alt="首頁全景配置實機畫面" loading="lazy" />
+            </div>
+            <div class="screen-caption">▲ 首頁全景零跳頁配置</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tutorial Panel 2 -->
+      <div class="tut-panel" id="tut-2" role="tabpanel">
+        <div>
+          <div class="tut-steps-list">
+            <div class="tut-step-item">
+              <div class="step-num">1</div>
+              <div>
+                <h4>點底部左側「⚡ 快記」：膠囊秒記或一句話連記多筆</h4>
+                <p>點任一顆智慧膠囊 0.9 秒完成記帳（底部會浮現微調列可秒改金額或復原）。切換「單句連記」輸入或語音說出<strong>「早餐 55，拿鐵 65 街口 小晴」</strong>，金額、帳戶、對象一次到位（點旁邊小 ⓘ 可看範例）。</p>
+              </div>
+            </div>
+            <div class="tut-step-item">
+              <div class="step-num">2</div>
+              <div>
+                <h4>點底部右側「＋ 記一筆／拆單」：內建計算機、掃發票、AI 拆單</h4>
+                <p>需要細記運費折扣、掃描台灣電子發票雙 QR、或匯入收據截圖給 AI 自動拆單分攤給不同合買對象時，點右側主鈕即可在同屏工作台完成（右上角附內建計算機）。</p>
+              </div>
+            </div>
+            <div class="tut-step-item">
+              <div class="step-num">3</div>
+              <div>
+                <h4>不方便掏手機？打開 Wear OS 手錶直接記</h4>
+                <p>手錶與手機自動同步最新「本月安心可花額度」與「常用快記膠囊」。在手錶點一下膠囊或點擊「🎤 語音秒記」，即使手機不在身邊也會先暫存手錶、連線後自動入帳！</p>
+              </div>
+            </div>
+          </div>
+          <div class="tut-tip-box">
+            💡 <strong>免跳設定頁秘訣：</strong>不論是快記膠囊、消費分類、受款對象或轉帳手續費膠囊，<strong>直接長按</strong>就能原地改名、換圖示、改預設金額！
+          </div>
+        </div>
+
+        <div class="tut-visuals">
+          <div class="zoomable" data-caption="單句多筆連記抽屜：同時解析多筆品項、指定扣款帳戶與對象">
+            <div class="device-phone">
+              <img src="assets/img/screens/phone_quick_log_and_voice.png" alt="秒速快記與單句連記操作畫面" loading="lazy" />
+            </div>
+            <div class="screen-caption">▲ 底部「⚡ 快記」抽屜</div>
+          </div>
+          <div class="zoomable" data-caption="Wear OS 智慧手錶：抬腕即看安心餘額與語音／膠囊秒記">
+            <div class="device-watch" style="width: 210px; height: 210px; margin: 0 auto;">
+              <img src="assets/img/screens/wear_wrist_cockpit.png" alt="Wear OS 手錶秒記畫面" loading="lazy" />
+            </div>
+            <div class="screen-caption">▲ Wear OS 抬腕秒記</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tutorial Panel 3 -->
+      <div class="tut-panel" id="tut-3" role="tabpanel">
+        <div>
+          <div class="tut-steps-list">
+            <div class="tut-step-item">
+              <div class="step-num">1</div>
+              <div>
+                <h4>建立每月固定週期帳單（或一鍵從歷史帳自動抓取）</h4>
+                <p>進入「走勢圖與帳戶 ➔ 週期帳單 ＆ 信用卡對帳核銷」，點<strong>「✨ 自動抓歷史帳」</strong>或「＋ 新增」，設定每月幾號扣房貸、房租、管理費。設好後每月 1 號自動預留額度！</p>
+              </div>
+            </div>
+            <div class="tut-step-item">
+              <div class="step-num">2</div>
+              <div>
+                <h4>收到扣款通知或轉帳完成後，點「✓ 核銷入帳」</h4>
+                <p>扣款日前若自動扣款銀行戶餘額不足，系統會主動跳出差額預警，點深藍按鈕即可從免手續費薪資戶預填差額補錢；實際扣款後點「✓ 核銷入帳」即寫入真實帳本。</p>
+              </div>
+            </div>
+            <div class="tut-step-item">
+              <div class="step-num">3</div>
+              <div>
+                <h4>收到信用卡帳單：輸入總額或 AI 截圖一鍵抓差額</h4>
+                <p>點信用卡旁的「對帳核銷」，輸入本期銀行帳單金額（或上傳電子帳單截圖）。若與 App 統計不同，系統會自動列出<strong>結帳日前夕可能延後請款的刷卡紀錄</strong>供你一鍵移入下期，確認無誤再核銷扣款！</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tut-visuals single-visual">
+          <div class="zoomable" data-caption="週期帳單與信用卡對帳核銷中心：扣款戶餘額不足預警、免手續費補轉與一鍵核銷">
+            <div class="device-phone">
+              <img src="assets/img/screens/phone_recurring_card_verify.png" alt="週期帳單與信用卡對帳核銷教學畫面" loading="lazy" />
+            </div>
+            <div class="screen-caption">▲ 週期固定帳單 ＆ 信用卡對帳核銷中心</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tutorial Panel 4 -->
+      <div class="tut-panel" id="tut-4" role="tabpanel">
+        <div>
+          <div class="tut-steps-list">
+            <div class="tut-step-item">
+              <div class="step-num">1</div>
+              <div>
+                <h4>首頁主卡左右滑三頁：餘額 ⇄ 逐日走勢 ⇄ 近月收支</h4>
+                <p>主卡右上角可直接點選或左右滑動切換：第 1 頁看當下安心餘額、第 2 頁看本月逐日曲線有沒有守在虛線上方、第 3 頁看近 6 / 12 個月收支結餘有沒有比上個月進步。</p>
+              </div>
+            </div>
+            <div class="tut-step-item">
+              <div class="step-num">2</div>
+              <div>
+                <h4>點「走勢圖與帳戶（看前途）」切換續航推演與消費圓環</h4>
+                <p>內頁頂部雙按鈕平分：左看「💧 存款續航推演」（下方鉛筆膠囊可隨時調整月預算與固定預留），右看「🍩 全帳本消費分析」（可切換本月／近3／6／12月、依對象／帳戶、排除固定大額、點大類看子分類細項，返回點「← 返回全部大類」）。</p>
+              </div>
+            </div>
+            <div class="tut-step-item">
+              <div class="step-num">3</div>
+              <div>
+                <h4>往下滑看「🧭 前途理財命盤」並分享高清財運籤圖卡</h4>
+                <p>切換「今日財運／本週財勢／本月命盤」查看專屬守財幸運上限、分類預算爆表提醒與對症開運處方；點右上角<strong>「🔮 分享財運籤圖」</strong>即可產出零金額隱私外洩的深藍金邊靈籤圖卡分享到社群！</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tut-visuals">
+          <div class="zoomable" data-caption="全帳本消費分析：一鍵排除固定大額，點「看細項 ▸」深入子分類">
+            <div class="device-phone">
+              <img src="assets/img/screens/phone_spending_analytics.png" alt="消費圓環分析操作畫面" loading="lazy" />
+            </div>
+            <div class="screen-caption">▲ 全帳本消費圓環分析</div>
+          </div>
+          <div class="zoomable" data-caption="點「🔮 分享財運籤圖」實際產出的 1080p 深藍金邊星象靈籤圖卡（自動隱去真實存款金額，傳到 LINE／限動話題感滿分！）">
+            <div style="border-radius: 22px; overflow: hidden; box-shadow: var(--shadow-lg); border: 2px solid rgba(245, 158, 11, 0.45); max-width: 286px; margin: 0 auto;">
+              <img src="assets/img/screens/fortune_slip_card.png" alt="實際匯出之錢圖今日理財靈籤高清圖卡" loading="lazy" />
+            </div>
+            <div class="screen-caption">▲ 實際匯出之「今日理財靈籤」圖卡</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tutorial Panel 5 -->
+      <div class="tut-panel" id="tut-5" role="tabpanel">
+        <div>
+          <div class="tut-steps-list">
+            <div class="tut-step-item">
+              <div class="step-num">1</div>
+              <div>
+                <h4>免共帳吵架：用「對象篩選報表」清楚對帳各自管錢</h4>
+                <p>夫妻或室友不必強迫共用同一個帳本！平時記帳標註對象（如「家庭共管」），月底點首頁右上角<strong>「📊 報表」</strong>一鍵切換「🏠 家庭共同開銷對帳」，直出高清對帳長圖傳 LINE、離線匯出 <code>.xlsx</code> 或產出含手機速覽頁的 Google Sheets！</p>
+              </div>
+            </div>
+            <div class="tut-step-item">
+              <div class="step-num">2</div>
+              <div>
+                <h4>設定專屬加密密碼，開啟每日自動備份與 Google Drive 同步</h4>
+                <p>點右上角<strong>「☁️ 加密備份／已同步」</strong>，設定兩次確認的加密密碼（可綁定生物辨識免重複輸入）。全程僅申請最小 <code>drive.file</code> 權限，只存取錢圖專屬資料夾、完全碰不到您雲端硬碟裡的其他私人檔案。</p>
+              </div>
+            </div>
+            <div class="tut-step-item">
+              <div class="step-num">3</div>
+              <div>
+                <h4>跨裝置防呆保護，換機或雙機記帳不亂帳</h4>
+                <p>從雲端或 <code>.pmbackup</code> 還原時，若尚未輸入密碼會貼心彈框引導解密；跨手機與平板同步時內建三道防呆校驗，杜絕誤按合併造成帳戶重複或餘額錯亂。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tut-visuals">
+          <div class="zoomable" data-caption="多格式對帳報表中心：支援常用對象組別秒切換，一鍵輸出對帳長圖、離線 Excel 與 Google Sheets">
+            <div class="device-phone">
+              <img src="assets/img/screens/phone_reports_center.png" alt="收支對帳與匯出報表中心畫面" loading="lazy" />
+            </div>
+            <div class="screen-caption">▲ 對象篩選 ＆ 多格式對帳報表</div>
+          </div>
+          <div class="zoomable" data-caption="記帳積分中心：溫柔補簽日曆、零消費打卡與免費兌換 AI 識圖／報表／Pro 體驗">
+            <div class="device-phone">
+              <img src="assets/img/screens/phone_points_reward_shop.png" alt="記帳積分中心與兌換商店畫面" loading="lazy" />
+            </div>
+            <div class="screen-caption">▲ 打卡積分日曆 ＆ 免費兌換商店</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 7: 1-Minute Gesture & Icon Cheat Sheet -->
+  <section class="section section-alt" id="gestures">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Quick Cheat-Sheet</span>
+        <h2>1 分鐘必學手勢與圖示速查表</h2>
+        <p>記住這 6 個直覺手勢，完全不用翻找複雜的設定選單。</p>
+      </div>
+
+      <div class="gesture-grid">
+        <div class="gesture-card">
+          <span class="gesture-badge">✏️ 看到鉛筆就能改</span>
+          <h4>原地直改免跳頁</h4>
+          <p>月預算、固定帳單預留、外幣匯率旁只要有 <code>✏️</code> 鉛筆圖示，點一下立即原地彈框修改並即時重算圖表。</p>
+        </div>
+
+        <div class="gesture-card">
+          <span class="gesture-badge">👆 左右滑動主卡</span>
+          <h4>1 卡切換 3 大核心視角</h4>
+          <p>首頁頂部主卡左右滑（或點右上角分段鈕），秒切「安心餘額 ⇄ 當月逐日走勢 ⇄ 近 6/12 月收支對比」。</p>
+        </div>
+
+        <div class="gesture-card">
+          <span class="gesture-badge">⏱️ 長按膠囊／分類</span>
+          <h4>就地改名・改金額・換圖示</h4>
+          <p>長按任一顆快記膠囊、消費分類或轉帳手續費膠囊，即可原地改預設金額、綁定帳戶或排序，拒絕迷路設定頁。</p>
+        </div>
+
+        <div class="gesture-card">
+          <span class="gesture-badge">🔀 拖曳帳戶膠囊</span>
+          <h4>A 拖到 B 秒開預填轉帳</h4>
+          <p>在首頁帳戶快捷列按住「薪資戶」拖曳到「信用卡／扣款戶」，直接滑出預填好雙方帳戶與免手續費倒數的轉帳抽屜！</p>
+        </div>
+
+        <div class="gesture-card">
+          <span class="gesture-badge">↔️ 明細左滑／右滑</span>
+          <h4>右滑編輯・左滑刪除（附復原）</h4>
+          <p>流水明細往右滑立即修改內容，往左滑刪除；手滑誤刪免驚慌，底部會立即浮現 5 秒「復原」按鈕一鍵救回。</p>
+        </div>
+
+        <div class="gesture-card">
+          <span class="gesture-badge">❓ 右上角問號鈕</span>
+          <h4>隨時召喚狙擊鏡導覽</h4>
+          <p>隔太久忘記某個功能在哪？點首頁右上角 <code>？</code> 即可重播「首頁／前途／報表／備份」任一章節互動聚光燈教學。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 8: Honest Affordable Pricing & Points Reward System -->
+  <section class="section" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Honest &amp; Kind Pricing</span>
+        <h2>無廣告・不賣個資・每天約 NT$1 的佛心透明方案</h2>
+        <p>我們不綁定你的雲端發票帳密、不塞滿版廣告、更不把你的消費習慣賣給數據商。<br />免費版就足夠日常小資長期使用；覺得真的有幫到你、或需要雲端 AI 與跨機同步再支持訂閱！</p>
+      </div>
+
+      <div class="pricing-grid">
+        <!-- Free Forever -->
+        <div class="price-card">
+          <div>
+            <div class="price-tier">🌱 免費版 Free Forever</div>
+            <div class="price-amount">NT$ 0 <span>／永久無廣告</span></div>
+            <div class="price-subnote">✓ 小資日常記帳與舊帳搬家完整免費</div>
+            <ul class="price-list">
+              <li>無限記帳筆數 ＋ 永久零廣告干擾</li>
+              <li>Financisto 與主流 CSV 舊帳完整匯入</li>
+              <li>三池防錯覺帳戶（最多 5 個活躍帳戶）</li>
+              <li>月預算時間配速 ＋ 2 個活躍築夢資金池</li>
+              <li>智慧快記膠囊、單句語音連記、台灣發票雙 QR 離線掃描</li>
+              <li>前途理財命盤（日／週／月運）＋ 本月消費圓環分析</li>
+              <li>Wear OS 手錶秒記 ＋ 本機／雲端手動加密備份</li>
+              <li>贈送 3 次多格式對帳報表匯出體驗</li>
+            </ul>
+          </div>
+          <a class="btn-secondary" style="background: var(--navy-900); justify-content: center;" href="#tutorials">免費開始建立好習慣</a>
+        </div>
+
+        <!-- Annual Pro (Recommended) -->
+        <div class="price-card featured">
+          <div class="popular-ribbon">👑 最受歡迎・含 30 天免費完整試用</div>
+          <div>
+            <div class="price-tier">🚀 Pro 專業年訂方案</div>
+            <div class="price-amount">NT$ 390 <span>／年（或月訂 NT$50）</span></div>
+            <div class="price-subnote">★ 折合每天約 NT$ 1.06（不到國際同級軟體 1/9 價格）</div>
+            <ul class="price-list">
+              <li><strong>包含免費版所有功能，並全面解鎖：</strong></li>
+              <li>無限帳戶與多幣別外幣錢包 ＋ 跨轉免手續費次數倒數</li>
+              <li>無限三態築夢資金池 ＋ 專項預算執行追蹤卡</li>
+              <li><strong>跨期消費圓環分析（近 3 / 6 / 12 月＆自訂區間趨勢抓漏）</strong></li>
+              <li><strong>AI 收據／網購截圖自動拆單 ＆ 電子帳單 AI 對帳額度</strong></li>
+              <li>合買頭像比例分攤與代墊應收款追蹤沖銷</li>
+              <li>Google Drive 多裝置（手機／摺疊／平板）AES-256 增量同步</li>
+              <li>無限次純淨無署名 LINE 對帳長圖、離線 Excel 與 Google Sheets</li>
+            </ul>
+          </div>
+          <a class="btn-primary" style="justify-content: center;" href="#top">免費試用 30 天完整 Pro 功能</a>
+        </div>
+
+        <!-- Lifetime Buyout -->
+        <div class="price-card">
+          <div>
+            <div class="price-tier">💎 Pro 終身買斷方案</div>
+            <div class="price-amount">NT$ 690 <span>／早鳥買斷（原價 $890）</span></div>
+            <div class="price-subnote">✓ 一次付費永久擁有，免月費訂閱焦慮</div>
+            <ul class="price-list">
+              <li>永久解鎖無限帳戶、無限築夢池與跨期 3/6/12 月消費分析</li>
+              <li>永久解鎖多機 Google Drive 加密同步與純淨無署名報表</li>
+              <li>每月享有內建基礎雲端 AI 截圖辨識額度</li>
+              <li>支援進階設定自行綁定個人 Google AI Studio 金鑰無限擴充</li>
+              <li>搭配打卡積分可隨時兌換額外 AI 擴充包</li>
+            </ul>
+          </div>
+          <a class="btn-secondary" style="background: var(--primary); border-color: var(--primary); justify-content: center;" href="#top">早鳥一次買斷永久解鎖</a>
+        </div>
+      </div>
+
+      <!-- Points Reward Callout -->
+      <div class="points-callout">
+        <div>
+          <h3>🪙 養成記帳好習慣就能當錢花：溫柔打卡積分免費換 Pro 與 AI 額度！</h3>
+          <p>
+            不必怕忘記一天就斷簽崩潰！在錢圖<strong>「補記昨天的帳」自動算已簽到（免扣補簽卡）</strong>，今天沒花錢點<strong>「🌿 零消費打卡」</strong>照樣領 +10 點，舊帳搬家老用戶開箱再送歡迎禮！累積積分可直接免費兌換：
+          </p>
+          <div class="points-chips">
+            <span class="points-chip">✨ 30 點 ➔ AI 截圖拆單／對帳 +1 次</span>
+            <span class="points-chip">🛡️ 50 點 ➔ 免斷簽補簽護盾 ×1</span>
+            <span class="points-chip">📊 60 點 ➔ 對帳報表匯出 +1 次</span>
+            <span class="points-chip">🎟️ 250 點 ➔ Pro 全功能 3 天體驗券（解鎖 3/6/12 月分析）</span>
+          </div>
+        </div>
+        <div class="zoomable" data-caption="記帳積分中心：透明計分不灌水，免費兌換 AI 識圖、報表與 3 天 Pro 全功能體驗券">
+          <div class="device-phone" style="max-width: 200px;">
+            <img src="assets/img/screens/phone_points_reward_shop.png" alt="記帳積分免費兌換商店" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 9: FAQ -->
+  <section class="section section-alt" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">FAQ</span>
+        <h2>常見問題解答</h2>
+        <p>關於資料隱私、跨機同步、舊帳搬家與帳務邏輯的清楚說明。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button class="faq-question" aria-expanded="true">
+            <span>Q1. 錢圖會不會看到我的帳本資料或需要輸入銀行帳號密碼？</span>
+            <span class="faq-icon">＋</span>
+          </button>
+          <div class="faq-answer">
+            <strong>完全不會！</strong>《錢圖 PlanMap》沒有自建任何帳務後端伺服器，也絕不要求連接您的網路銀行帳號密碼。所有帳務 100% 儲存在您的裝置本機；即使您開啟 Google Drive 雲端備份，檔案在離開手機前也已用您自訂的密碼進行 <strong>PBKDF2 + AES-256-GCM 端到端加密</strong>，且僅申請最小 <code>drive.file</code> 權限（完全無法存取您雲端硬碟裡的其他檔案）。詳見<a href="privacy.html" style="color: var(--primary); font-weight: 700;">隱私權政策</a>。
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Q2. 我以前在其他記帳 App 記了好幾年的帳，可以搬過來嗎？</span>
+            <span class="faq-icon">＋</span>
+          </button>
+          <div class="faq-answer">
+            <strong>可以！</strong>支援開源 <strong>Financisto / Financisto Classic (<code>.backup</code>)</strong> 100% 無損匯入（自動還原樹狀分類、拆單與多幣別，並出示零誤差餘額校驗報告），同時支援自動嗅探匯入主流記帳軟體匯出的 <code>.csv</code> 檔案。若遇到特殊格式無法匯入，App 內建<strong>「一鍵脫敏格式回報」</strong>（自動把金額與個人文字去識別化，只傳欄位結構給作者），我們會快速為您擴充相容！
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Q3. 為什麼沒有「多人共用同一個雲端帳本」？夫妻或情侶怎麼對帳？</span>
+            <span class="faq-icon">＋</span>
+          </button>
+          <div class="faq-answer">
+            實務上許多家庭各自管錢，共用同一個帳本往往變成查帳壓力。錢圖採用更自在的<strong>「記帳標註對象 ＋ 報表組別一鍵出帳」</strong>設計：平時刷卡買菜選對象「家庭共管」，月底在報表中心點一下「🏠 家庭共同開銷對帳」，1 秒產出高清 LINE 對帳長圖或 Google 試算表分享給另一半，帳目清清楚楚、各自保有理財自由！
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Q4. 忘記備份加密密碼怎麼辦？可以幫忙重設嗎？</span>
+            <span class="faq-icon">＋</span>
+          </button>
+          <div class="faq-answer">
+            因為我們沒有伺服器、也不會留存您的密碼，一旦忘記加密密碼<strong>連開發者也無法解密您的雲端備份檔</strong>。因此 App 在設定密碼時設有雙重輸入確認，並支援透過手機指紋／臉部辨識安全記憶於系統硬體金鑰庫（Android Keystore），強烈建議開啟生物辨識記憶並妥善保存密碼。
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Q5. 手機跟平板同時記帳會不會把積分灌水或把帳搞亂？</span>
+            <span class="faq-icon">＋</span>
+          </button>
+          <div class="faq-answer">
+            不會！錢圖內建<strong>跨裝置帳本指紋防呆</strong>（防止不同人的帳本誤按合併），且記帳積分採用「依有效交易與打卡日曆唯一日期重算」機制，多台裝置不管同步合併幾次，積分都精準一致不灌水。
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a class="brand-link" href="#top" style="margin-bottom: 12px;">
+            <img class="brand-logo" src="assets/img/logo-512.png" alt="錢圖 PlanMap" />
+            <span>錢圖 PlanMap</span>
+          </a>
+          <p style="font-size: 0.9rem; color: #94A3B8; margin: 10px 0 0;">
+            首頁看錢圖，內頁看前途。<br />
+            專為真實生活節奏打造的 Local-First 單頁全景理財駕駛艙。<br />
+            無廣告・不綁銀行帳密・不販賣個人消費習慣。
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>快速導覽</h4>
+          <ul class="footer-links">
+            <li><a href="#three-questions">三大核心理財解答</a></li>
+            <li><a href="#fast-log">0.9 秒快記與 Wear OS 手錶</a></li>
+            <li><a href="#oracle-analytics">前途理財命盤與消費圓環分析</a></li>
+            <li><a href="#bills-cards">離線週期帳單與信用卡對帳核銷</a></li>
+            <li><a href="#tutorials">5 分鐘步步圖解教學</a></li>
+            <li><a href="#pricing">透明定價與打卡積分兌換</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>隱私與支援</h4>
+          <ul class="footer-links">
+            <li><a href="privacy.html">隱私權政策 (Privacy Policy · 中/英)</a></li>
+            <li><a href="mailto:jongren@gmail.com">聯絡開發者：jongren@gmail.com</a></li>
+            <li><a href="#gestures">1 分鐘必學手勢速查表</a></li>
+            <li><a href="#faq">常見問題 FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 錢圖 PlanMap (<code>com.jongren.planmap</code>). All rights reserved.</span>
+        <span>圖片均由模擬器虛擬示範帳本實機擷取 · 繁體中文主版（支援 12 國語系擴充架構）</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for High-Res Screenshot Inspection -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="實機畫面放大預覽">
+    <button class="lightbox-close" id="lightboxClose" aria-label="關閉預覽">✕</button>
+    <div class="lightbox-inner">
+      <img id="lightboxImg" src="" alt="" />
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -4,10 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>隱私權政策 Privacy Policy — 錢圖 PlanMap</title>
+  <link rel="icon" type="image/png" href="assets/img/logo-512.png" />
   <style>
     :root {
       --primary: #3B5EDA;
-      --navy: #1E2A5E;
+      --navy: #141E46;
       --bg: #F4F6FA;
       --card: #FFFFFF;
       --text: #0F172A;
@@ -18,7 +19,7 @@
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "Segoe UI", Roboto, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Segoe UI", Roboto, sans-serif;
       background: var(--bg);
       color: var(--text);
       line-height: 1.72;
@@ -29,8 +30,25 @@
       padding: 36px 20px;
       text-align: center;
     }
-    header h1 { margin: 0 0 8px; font-size: 1.75rem; }
-    header p { margin: 0; opacity: 0.9; font-size: 0.95rem; }
+    header h1 { margin: 12px 0 8px; font-size: 1.75rem; }
+    header p { margin: 0; opacity: 0.92; font-size: 0.95rem; }
+    .back-home {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: #fff;
+      text-decoration: none;
+      background: rgba(255,255,255,0.14);
+      border: 1px solid rgba(255,255,255,0.35);
+      padding: 6px 16px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      transition: background 0.2s ease;
+    }
+    .back-home:hover {
+      background: rgba(255,255,255,0.24);
+    }
     .lang-bar {
       display: flex;
       justify-content: center;
@@ -57,6 +75,7 @@
       border-radius: 16px;
       padding: 24px 26px;
       margin-bottom: 20px;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.04);
     }
     h2 {
       color: var(--navy);
@@ -90,7 +109,12 @@
       text-align: center;
       color: var(--muted);
       font-size: 0.85rem;
-      padding: 16px;
+      padding: 16px 16px 36px;
+    }
+    footer a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
     }
     code {
       background: var(--soft);
@@ -102,6 +126,10 @@
 </head>
 <body>
   <header>
+    <div style="display:flex; justify-content:center; gap:10px; flex-wrap:wrap;">
+      <a class="back-home" href="index.html">← 返回繁體中文首頁與教學</a>
+      <a class="back-home" href="en.html">← Back to English Guide</a>
+    </div>
     <h1>錢圖 PlanMap 隱私權政策 / Privacy Policy</h1>
     <p>Local-First 個人理財駕駛艙・零自建伺服器・無廣告追蹤</p>
     <div class="lang-bar">
@@ -114,7 +142,7 @@
     <!-- Traditional Chinese -->
     <section class="card" id="zh-tw">
       <h2>繁體中文｜隱私權政策</h2>
-      <p class="meta">最後更新日期：2026 年 12 月 24 日｜應用程式套件名稱：<code>com.jongren.planmap</code></p>
+      <p class="meta">最後更新日期：2026 年 12 月 25 日｜應用程式套件名稱：<code>com.jongren.planmap</code></p>
 
       <div class="highlight">
         <strong>核心承諾：</strong>《錢圖 PlanMap》採用 <strong>Local-First（本機優先）架構</strong>，開發者<strong>沒有自建任何帳務後端伺服器</strong>，不收集、不販賣、也不將您的消費習慣用於廣告推播或第三方數據分析。
@@ -162,7 +190,7 @@
     <!-- English -->
     <section class="card" id="en">
       <h2>English｜Privacy Policy</h2>
-      <p class="meta">Last Updated: December 24, 2026 | Package Name: <code>com.jongren.planmap</code></p>
+      <p class="meta">Last Updated: December 25, 2026 | Package Name: <code>com.jongren.planmap</code></p>
 
       <div class="highlight">
         <strong>Core Commitment:</strong> PlanMap is built on a <strong>Local-First architecture</strong> with <strong>zero developer-operated backend servers</strong>. We do not collect, sell, rent, or use your financial records for advertising or behavioral profiling.
@@ -204,12 +232,12 @@
       </ul>
 
       <h3>6. Contact</h3>
-      <p>If you have any questions about this Privacy Policy, please contact: <strong><a href="mailto:jongren@gmail.com">jongren@gmail.com</a></strong>.</p>
+      <p>If you have any questions about this Privacy Policy, please contact: <strong><a href="mailto:jongren@gmail.com">jongren@gmail.com</a></strong>。</p>
     </section>
   </main>
 
   <footer>
-    &copy; 2026 錢圖 PlanMap. All rights reserved.
+    &copy; 2026 錢圖 PlanMap. All rights reserved. · <a href="index.html">返回產品首頁與操作教學</a>
   </footer>
 </body>
 </html>

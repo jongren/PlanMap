@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PlanMap — Know What Is Truly Safe to Spend &amp; Map Your Financial Future | Official Guide</title>
+  <meta name="description" content="Stop tracking dead history. PlanMap answers your 3 biggest money questions in 3 seconds: How much can I safely spend right now? How close am I to my goals? Am I doing better than last month? Zero bank login, zero ads, Wear OS voice logging, and Data-Backed Money Fortune." />
+  <meta property="og:title" content="PlanMap — Safe-to-Spend Cockpit, Offline Bill Verification &amp; Money Fortune" />
+  <meta property="og:description" content="Proactive budgeting without the steep learning curve, bank-login privacy risks, or $109/yr subscription. Built for Phone, Foldable, Tablet &amp; Wear OS." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/img/logo-512.png" />
+  <link rel="icon" type="image/png" href="assets/img/logo-512.png" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+  <!-- Sticky Top Navigation -->
+  <nav class="site-nav" aria-label="Main Navigation">
+    <div class="nav-inner">
+      <a class="brand-link" href="#top">
+        <img class="brand-logo" src="assets/img/logo-512.png" alt="PlanMap Icon" />
+        <span>
+          PlanMap
+          <span class="brand-sub">Safe-to-Spend · Future Runway</span>
+        </span>
+      </a>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">☰ Menu</button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#three-questions">3 Core Questions</a>
+        <a href="#fast-log">Fast Log &amp; Watch</a>
+        <a href="#oracle-analytics">Fortune &amp; Analytics</a>
+        <a href="#bills-cards">Bills &amp; Cards</a>
+        <a href="#tutorials">How-To Guide</a>
+        <a href="#gestures">Gestures</a>
+        <a href="#pricing">Pricing &amp; Perks</a>
+        <a href="privacy.html#en">Privacy</a>
+      </div>
+
+      <div class="nav-actions">
+        <a class="lang-pill" href="index.html" style="text-decoration: none;" title="切換至繁體中文">🇹🇼 繁體中文</a>
+        <a class="nav-cta" href="#tutorials">📖 Quick Guide</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow-badge">🧭 Zero-Jump Panoramic Financial Cockpit · Phone / Foldable / Tablet / Wear OS</div>
+        <h1>
+          Stop Logging Where Money <em>Already</em> Went.<br />
+          See What’s <span class="accent-mint">Safe to Spend Today</span> &amp;<br />
+          Chart Your <span class="accent-gold">Financial Future</span>.
+        </h1>
+        <p class="hero-lead">
+          Most people quit expense trackers because post-mortem spreadsheets feel pointless, tedious, and hard to learn. <strong>PlanMap</strong> gives you YNAB-level clarity with zero learning curve: automatic 3-pool isolation (hiding savings vaults &amp; reserving credit card swipes immediately), 0.9-second quick capsules, Wear OS wrist voice logging, 100% offline bill &amp; credit card statement reconciliation (<strong>no bank password or Plaid link required</strong>), and our signature <strong>Data-Backed Money Fortune</strong>.
+        </p>
+
+        <div class="hero-pills">
+          <span class="hero-pill">⚡ 0.9s Tap &amp; Multi-Item Voice Log</span>
+          <span class="hero-pill">⌚ Wear OS Wrist Balance &amp; Voice</span>
+          <span class="hero-pill">🔒 Zero Bank Login · Zero Ads · Local-First</span>
+          <span class="hero-pill">🧭 Daily / Weekly / Monthly Money Fortune</span>
+          <span class="hero-pill">🪙 Check-In Points Redeem Free AI &amp; Pro</span>
+        </div>
+
+        <div class="hero-ctas">
+          <a class="btn-primary" href="#tutorials">🚀 5-Minute Visual Guide</a>
+          <a class="btn-secondary" href="#three-questions">💡 Why PlanMap Works</a>
+        </div>
+
+        <div class="hero-trust-note">
+          <span>✓ End-to-End AES-256 Encrypted Sync</span>
+          <span>✓ Lossless CSV &amp; Financisto Migration</span>
+          <span>✓ Click any live emulator screenshot to zoom</span>
+        </div>
+      </div>
+
+      <!-- Multi-Device Real Emulator Stage -->
+      <div class="hero-stage">
+        <div class="device-phone zoomable" data-caption="Phone Home Cockpit: Instant Safe-to-Spend balance, Today's Pace Tick ▲, Daily Fortune teaser, and Auto-Debit Low-Balance Early Warning">
+          <img src="assets/img/screens/phone_home_safe_to_spend.png" alt="PlanMap Phone Home Safe-to-Spend Cockpit" />
+        </div>
+
+        <div class="hero-stage-right">
+          <div class="device-tablet zoomable" data-caption="Tablet Landscape Cockpit: Left column shows Safe-to-Spend &amp; Sinking Funds; Right column keeps upcoming bill alerts, accounts &amp; 1-tap Quick Log ready">
+            <img src="assets/img/screens/tablet_3pane_cockpit.png" alt="PlanMap Tablet Landscape Cockpit" />
+          </div>
+
+          <div class="watch-card-row zoomable" data-caption="Wear OS Smartwatch: Hands full at the coffee counter? Glance at your wrist to check Safe-to-Spend, tap a capsule, or speak one sentence to log!">
+            <div class="device-watch">
+              <img src="assets/img/screens/wear_wrist_cockpit.png" alt="PlanMap Wear OS Wrist Cockpit" />
+            </div>
+            <div class="watch-caption">
+              <h4>⌚ Hands Full? Log from Your Wrist</h4>
+              <p>Carrying groceries or grabbing coffee? Glance at your Wear OS watch for your live Safe-to-Spend allowance, tap a capsule, or speak “Bagel 6, Latte 5” in 1 second!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Section 1: The 3 Core Life Questions -->
+  <section class="section" id="three-questions">
+    <div class="container">
+      <div class="manifesto-banner">
+        <div class="manifesto-quote">
+          💬 <strong>Why We Built PlanMap:</strong> “Recording expenses after the money is already gone only creates guilt. We love proactive zero-based budgeting, so we stripped away the accounting jargon, eliminated bank-linking security risks, and priced Pro at <strong>under 1/8th the cost of big US budgeting apps</strong>.”
+        </div>
+        <div class="vs-chip">Zero Jargon · Zero Ads<br />~$1/mo Annual Pro (vs. $109/yr)</div>
+      </div>
+
+      <div class="section-header">
+        <span class="section-tag">Core Philosophy</span>
+        <h2>Answers Your 3 Most Important Money Questions in 3 Seconds</h2>
+        <p>No accounting degree required—every dollar gets a clear job before you spend it.</p>
+      </div>
+
+      <div class="questions-grid">
+        <article class="question-card">
+          <div>
+            <span class="q-number">Question 01 · Peace of Mind Now</span>
+            <h3>“How much can I safely spend right now?”</h3>
+            <p>Checking a big bank balance creates a dangerous “illusion of wealth” right before mortgage and credit card bills hit. PlanMap’s <strong>3-Pool Anti-Illusion Engine</strong> shows your true discretionary cushion.</p>
+            <ul class="feature-bullets">
+              <li><strong>3-Pool Isolation:</strong> Credit card swipes deduct from Safe-to-Spend immediately; high-yield savings vaults stay 100% hidden from daily spending.</li>
+              <li><strong>Time-Paced Waterline ▲:</strong> Compare remaining budget against the day of the month and see your exact safe daily allowance.</li>
+              <li><strong>7-Day Grocery Buffer:</strong> Buying a full week of groceries on Day 2 won’t trigger a false “overspent” alarm.</li>
+            </ul>
+          </div>
+          <div class="q-screen-preview zoomable" data-caption="Hero Page 2 — Monthly Daily Pace Curve: Fixed recurring bills are reserved from Day 1 (zero fake cliff drops!), with a 7-day shopping buffer">
+            <div class="device-phone">
+              <img src="assets/img/screens/phone_hero_daily_curve.png" alt="Monthly Daily Pace Curve" loading="lazy" />
+            </div>
+          </div>
+        </article>
+
+        <article class="question-card">
+          <div>
+            <span class="q-number">Question 02 · Goals Without Spreadsheets</span>
+            <h3>“How far am I from the life I want?”</h3>
+            <p>Even if you’ve never budgeted before, PlanMap turns vacations, emergency funds, and investing into effortless visual tracks.</p>
+            <ul class="feature-bullets">
+              <li><strong>3-Mode Sinking Funds:</strong> Target-by-Date (auto-calculates monthly set-aside), Fixed Monthly Contribution, and Refill-Up-to-Cap (auto-repair / emergency buffer).</li>
+              <li><strong>Real-Balance Sanity Lamp:</strong> Verifies your virtual goal buckets never exceed the real cash sitting in your linked bank accounts.</li>
+              <li><strong>1–12 Month Cash Runway:</strong> Projects your future liquid trajectory relative to the $0 danger line.</li>
+            </ul>
+          </div>
+          <div class="q-screen-preview zoomable" data-caption="1–12 Month Liquid Runway Projection: Visualizes your 12-month trajectory and lets you tweak Monthly Budget &amp; Fixed Reserves inline">
+            <div class="device-phone">
+              <img src="assets/img/screens/phone_runway_projection.png" alt="1 to 12 Month Runway Projection" loading="lazy" />
+            </div>
+          </div>
+        </article>
+
+        <article class="question-card">
+          <div>
+            <span class="q-number">Question 03 · Month-Over-Month Progress</span>
+            <h3>“Am I doing better this month than last month?”</h3>
+            <p>Stay motivated by seeing real progress every week—without waiting until New Year’s Eve to review your finances.</p>
+            <ul class="feature-bullets">
+              <li><strong>6 &amp; 12-Month Cashflow Bars:</strong> Swipe the top card to compare monthly income, expenses, and average net savings (in-progress month won’t skew your average).</li>
+              <li><strong>1-Tap “Exclude Fixed Bills” Donut:</strong> Strip out rent/mortgage to reveal controllable dining, shopping, and coffee trends—with built-in smart category budgets!</li>
+              <li><strong>Gentle Streak &amp; No-Spend Check-Ins:</strong> Didn’t spend a dime today? Tap “🌿 No-Spend +10” to earn points!</li>
+            </ul>
+          </div>
+          <div class="q-screen-preview zoomable" data-caption="Hero Page 3 — 6M/12M Income vs. Expense Cashflow Comparison">
+            <div class="device-phone">
+              <img src="assets/img/screens/phone_hero_6m_cashflow.png" alt="6M and 12M Cashflow Comparison" loading="lazy" />
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Ultra-Fast Logging -->
+  <section class="section section-alt" id="fast-log">
+    <div class="container split-showcase">
+      <div>
+        <span class="section-tag">Zero-Friction Logging</span>
+        <h2>Solve the #1 Pain Point: Log in Under 1 Second (Or Without Your Phone)</h2>
+        <p style="color: var(--text-secondary); margin-bottom: 24px;">
+          Traditional trackers force 5 screen jumps for a $5 coffee. PlanMap keeps everything on a single panoramic cockpit—or right on your smartwatch:
+        </p>
+
+        <div class="method-cards">
+          <div class="method-card">
+            <div class="method-icon">⚡</div>
+            <h4>0.9s Time-Aware Smart Capsules</h4>
+            <p>Automatically recommends morning breakfast, noon lunch, and afternoon coffee capsules based on your routine—while excluding monthly rent/HOA bills. Long-press to edit in place.</p>
+          </div>
+
+          <div class="method-card">
+            <div class="method-icon">🎙️</div>
+            <h4>One-Sentence Multi-Item Voice Log</h4>
+            <p>Speak or type <strong>“Breakfast wrap 55, Iced latte 65 Mobile Pay”</strong>—PlanMap splits items, assigns payment accounts &amp; people, and flags potential same-day duplicates!</p>
+          </div>
+
+          <div class="method-card">
+            <div class="method-icon">🧾</div>
+            <h4>AI Receipt Split &amp; Built-In Calculator</h4>
+            <p>Snap a Costco or online order screenshot to extract line items automatically, use the built-in <strong>calculator</strong> for discounts/tips, or scan offline QR invoices.</p>
+          </div>
+
+          <div class="method-card">
+            <div class="method-icon">🤝</div>
+            <h4>Co-Buy &amp; IOU Budget Isolation</h4>
+            <p>Splitting a group bill? Your friend’s share goes into an isolated <strong>Receivable (IOU)</strong> bucket so paying for the table never blows up your personal dining budget!</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="dual-phone-duo">
+        <div class="zoomable" data-caption="Quick-Log Drawer: Natural-language multi-item voice/text parsing with account &amp; person matching plus duplicate-amount guard">
+          <div class="device-phone">
+            <img src="assets/img/screens/phone_quick_log_and_voice.png" alt="Multi-Item Voice Quick Log" loading="lazy" />
+          </div>
+          <div class="screen-caption">▲ One-Sentence Multi-Item Voice Log</div>
+        </div>
+
+        <div class="zoomable" data-caption="Same-Screen Receipt Split &amp; Built-In Calculator Workbench">
+          <div class="device-phone">
+            <img src="assets/img/screens/phone_ai_split_cobuy.png" alt="AI Receipt Split and Calculator Workbench" loading="lazy" />
+          </div>
+          <div class="screen-caption">▲ AI Receipt Split + Built-In Calculator</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Data-Backed Money Fortune & Analytics -->
+  <section class="section section-dark" id="oracle-analytics">
+    <div class="container oracle-grid">
+      <div class="oracle-phones">
+        <div class="zoomable" data-caption="Signature Money Fortune Compass: Daily, Weekly &amp; Monthly behavioral finance readings grounded in your real spending time-slots and pace">
+          <div class="device-phone">
+            <img src="assets/img/screens/phone_fortune_oracle.png" alt="Money Fortune Compass Daily Reading" loading="lazy" />
+          </div>
+          <div class="screen-caption">🧭 Daily / Weekly / Monthly Money Fortune</div>
+        </div>
+
+        <div class="zoomable" data-caption="Interactive Spending Donut + 1-Tap Smart Category Budget Allocator + Subcategory Drill-Down">
+          <div class="device-phone">
+            <img src="assets/img/screens/phone_spending_analytics.png" alt="Interactive Spending Donut and Smart Category Budgets" loading="lazy" />
+          </div>
+          <div class="screen-caption">🍩 Spending Donut + Smart Category Budgets</div>
+        </div>
+      </div>
+
+      <div>
+        <span class="section-tag">Signature Behavioral Finance</span>
+        <h2>Meet Your Daily “Money Fortune” × Smart Spending Diagnostics</h2>
+        <p style="color: rgba(226, 232, 240, 0.9); margin-bottom: 24px;">
+          People check daily horoscopes because they’re fun and conversational—even when they’re random. <strong>PlanMap computes a playful Daily, Weekly, and Monthly Money Fortune backed by your real spending habits!</strong>
+        </p>
+
+        <div class="oracle-feature-list">
+          <div class="oracle-card-item">
+            <h3>☀️ Behavioral “Today’s Do’s &amp; Taboos”</h3>
+            <p>PlanMap spots your real impulse windows—like late-night Thursday online shopping or tight category budgets—and translates dry numbers into warm, non-judgmental daily guidance and a safe lucky spending cap right from the Home banner.</p>
+          </div>
+
+          <div class="oracle-card-item">
+            <h3>🍩 1-Tap “Exclude Fixed Bills” &amp; “Smart Budget Auto-Fill”</h3>
+            <p>Filter out rent/mortgage in one tap to see where discretionary dollars actually go, drill down into 2-level subcategories, and tap <strong>“✨ Auto-Allocate Budgets”</strong> to set smart category guardrails without doing math!</p>
+          </div>
+
+          <div class="oracle-card-item">
+            <h3>🔮 Shareable Privacy-Safe Fortune Card (Zero Dollar Amounts Leaked!)</h3>
+            <p>Export a gorgeous royal-gold &amp; deep-navy <strong>Money Fortune Card</strong> to share in group chats or Stories—every real account balance and dollar figure is automatically masked for 100% financial privacy.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Offline Recurring Bills & Credit Card Verification -->
+  <section class="section" id="bills-cards">
+    <div class="container split-showcase">
+      <div>
+        <div class="offline-badge-strip">🛡️ 100% On-Device &amp; Offline · No Plaid or Bank Login Required</div>
+        <h2>Recurring Bills &amp; Credit Card Statement Reconciliation</h2>
+        <p style="color: var(--text-secondary); margin-bottom: 22px;">
+          Uncomfortable handing your bank credentials to third-party aggregators—or frustrated when broken bank connections miss charges? PlanMap solves bill management <strong>100% offline on your device</strong>:
+        </p>
+
+        <div class="bill-steps">
+          <div class="bill-step">
+            <h4>1️⃣ Day-1 Upfront Bill Reservation (Aligned with Online Banking)</h4>
+            <p>Monthly mortgage, rent, and HOA bills are deducted from your Safe-to-Spend budget on Day 1 so you don’t overspend early in the month—while keeping your bank account’s settled balance 100% aligned with your bank app until you tap “Settle.”</p>
+          </div>
+
+          <div class="bill-step">
+            <h4>2️⃣ Auto-Debit Bank Shortfall Early Warning + Free-Transfer Countdown</h4>
+            <p>PlanMap totals upcoming auto-debit bills and credit card payments tied to each checking account. If funds are short, it alerts you days ahead and pre-fills a top-up transfer from your salary account (tracking monthly fee-free transfer quotas).</p>
+          </div>
+
+          <div class="bill-step">
+            <h4>3️⃣ Credit Card Posting-Lag Catcher (Swipe Date ≠ Statement Date)</h4>
+            <p>Purchases made right before your statement closing date often post to next month’s bill. Enter your statement total (or scan an e-statement screenshot with AI) to pinpoint delayed near-cutoff charges and defer them in 1 tap!</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="dual-phone-duo">
+        <div class="zoomable" data-caption="Recurring Bills &amp; Credit Card Verification Hub: Auto-debit checking shortfall alert + 1-tap fee-free top-up transfer">
+          <div class="device-phone">
+            <img src="assets/img/screens/phone_recurring_card_verify.png" alt="Offline Recurring Bills and Auto-Debit Shortfall Alert" loading="lazy" />
+          </div>
+          <div class="screen-caption">▲ Auto-Debit Balance Check &amp; Bill Hub</div>
+        </div>
+
+        <div class="zoomable" data-caption="Exported Privacy-Safe Money Fortune Card: High-resolution shareable image with zero dollar figures exposed">
+          <div style="border-radius: 22px; overflow: hidden; box-shadow: var(--shadow-lg); border: 2px solid rgba(245, 158, 11, 0.45); max-width: 286px; margin: 0 auto;">
+            <img src="assets/img/screens/fortune_slip_card.png" alt="Exported Privacy-Safe Money Fortune Card" loading="lazy" />
+          </div>
+          <div class="screen-caption">▲ Shareable Privacy-Safe Fortune Card</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: Multi-Screen Family -->
+  <section class="section section-alt" id="devices">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Adaptive Across Every Screen</span>
+        <h2>Tailored for Phone, Unfolded Foldable, Tablet Theater &amp; Wear OS</h2>
+        <p>True responsive multi-pane layouts—never a stretched phone screen.</p>
+      </div>
+
+      <div class="family-bento">
+        <div class="family-card">
+          <div class="family-card-head">
+            <h3>📖 Foldable Unfolded: Dual-Pane Book Layout</h3>
+            <span class="family-badge">Pixel Fold / Galaxy Z Fold</span>
+          </div>
+          <p>Unfold to view Spending Analytics, Category Budgets &amp; Money Fortune on the left pane while keeping Quick Capsules, IOUs &amp; live transactions docked on the right.</p>
+          <div class="device-fold zoomable" data-caption="Pixel Fold Unfolded Dual-Pane Cockpit">
+            <img src="assets/img/screens/fold_dual_pane_cockpit.png" alt="Pixel Fold Dual-Pane Cockpit" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="family-card">
+          <div class="family-card-head">
+            <h3>🖥️ Tablet Landscape: Fullscreen Analytics Theater</h3>
+            <span class="family-badge">1-Tap Maximize View</span>
+          </div>
+          <p>Expand Runway Projections or Spending Donuts into a full-screen side-by-side theater view—ideal for monthly household check-ins on a tablet.</p>
+          <div class="device-tablet zoomable" data-caption="Tablet Fullscreen Analytics Theater with Fixed Bills Excluded ($11,475 discretionary breakdown)">
+            <img src="assets/img/screens/tablet_fullscreen_analytics.png" alt="Tablet Fullscreen Spending Analytics Theater" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 6: 5-Tab Visual How-To Guide -->
+  <section class="section" id="tutorials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Step-by-Step Guide</span>
+        <h2>Master PlanMap in 5 Minutes</h2>
+        <p>Switch tabs below for a quick visual walkthrough (click any screen to zoom).</p>
+      </div>
+
+      <div class="tutorial-tabs" role="tablist" aria-label="Tutorial Topics">
+        <button class="tut-tab-btn active" role="tab" aria-selected="true" data-tab="tut-1">1. 30s Setup &amp; Import</button>
+        <button class="tut-tab-btn" role="tab" aria-selected="false" data-tab="tut-2">2. Fast Log &amp; Watch</button>
+        <button class="tut-tab-btn" role="tab" aria-selected="false" data-tab="tut-3">3. Bills &amp; Credit Cards</button>
+        <button class="tut-tab-btn" role="tab" aria-selected="false" data-tab="tut-4">4. Fortune &amp; Analytics</button>
+        <button class="tut-tab-btn" role="tab" aria-selected="false" data-tab="tut-5">5. Partner Reports &amp; Sync</button>
+      </div>
+
+      <div class="tut-panel active" id="tut-1" role="tabpanel">
+        <div>
+          <div class="tut-steps-list">
+            <div class="tut-step-item">
+              <div class="step-num">1</div>
+              <div>
+                <h4>Pick Your Start: 30s Guided Setup, CSV / Financisto Import, or Cloud Restore</h4>
+                <p>New to budgeting? Pick a lifestyle persona and PlanMap automatically creates a 2-level category tree with <strong>Golden-Ratio default category budgets</strong>. Migrating? Import <strong>Financisto (.backup)</strong> with zero-error balance verification or mainstream CSV exports.</p>
+              </div>
+            </div>
+            <div class="tut-step-item">
+              <div class="step-num">2</div>
+              <div>
+                <h4>Assign 3-Pool Account Roles to Hide Your Savings Vault</h4>
+                <p>Mark checking/cash as Daily Spendable, credit cards as Pay-Later (auto-reserved on every swipe), and savings/brokerage as <strong>Vault</strong>—always selectable for transfers, 100% excluded from Safe-to-Spend.</p>
+              </div>
+            </div>
+            <div class="tut-step-item">
+              <div class="step-num">3</div>
+              <div>
+                <h4>Follow the Sniper-Spotlight Interactive Tour</h4>
+                <p>A crisp spotlight overlay highlights Home, Future Runway, Reports, and Encrypted Sync. Tap <strong>“?”</strong> in the top-right corner anytime to replay any chapter!</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="tut-visuals">
+          <div class="zoomable" data-caption="Interactive Spotlight Tour: Replayable anytime via the top-right '?' button">
+            <div class="device-phone">
+              <img src="assets/img/screens/phone_spotlight_guide.png" alt="Interactive Spotlight Tour" loading="lazy" />
+            </div>
+            <div class="screen-caption">▲ Interactive Spotlight Tour</div>
+          </div>
+          <div class="zoomable" data-caption="Single-Page Panoramic Home Cockpit">
+            <div class="device-phone">
+              <img src="assets/img/screens/phone_home_safe_to_spend.png" alt="Home Cockpit" loading="lazy" />
+            </div>
+            <div class="screen-caption">▲ Single-Page Home Cockpit</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tut-panel" id="tut-2" role="tabpanel">
+        <div>
+          <div class="tut-steps-list">
+            <div class="tut-step-item">
+              <div class="step-num">1</div>
+              <div>
+                <h4>Bottom-Left “⚡ Quick Log”: 0.9s Capsules &amp; Multi-Item Voice</h4>
+                <p>Tap any smart capsule for instant logging, or speak multiple items with payment accounts and people in one breath.</p>
+              </div>
+            </div>
+            <div class="tut-step-item">
+              <div class="step-num">2</div>
+              <div>
+                <h4>Bottom-Right “＋ Log / Split”: Calculator, QR &amp; AI Receipt Split</h4>
+                <p>Split Costco or group dinner receipts across friends on one screen—personal shares count toward your budget while friend shares stay cleanly isolated in Receivables.</p>
+              </div>
+            </div>
+            <div class="tut-step-item">
+              <div class="step-num">3</div>
+              <div>
+                <h4>Wear OS Watch: Offline-Ready Wrist Logging</h4>
+                <p>Tap a capsule or dictate on your watch even without your phone nearby; entries queue safely and auto-sync when reconnected.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="tut-visuals">
+          <div class="zoomable" data-caption="Quick-Log Multi-Sentence Voice &amp; Text Drawer">
+            <div class="device-phone">
+              <img src="assets/img/screens/phone_quick_log_and_voice.png" alt="Quick-Log Drawer" loading="lazy" />
+            </div>
+            <div class="screen-caption">▲ Quick-Log Drawer</div>
+          </div>
+          <div class="zoomable" data-caption="Wear OS Smartwatch Wrist Cockpit">
+            <div class="device-watch" style="width: 210px; height: 210px; margin: 0 auto;">
+              <img src="assets/img/screens/wear_wrist_cockpit.png" alt="Wear OS Watch" loading="lazy" />
+            </div>
+            <div class="screen-caption">▲ Wear OS Wrist Cockpit</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tut-panel" id="tut-3" role="tabpanel">
+        <div>
+          <div class="tut-steps-list">
+            <div class="tut-step-item">
+              <div class="step-num">1</div>
+              <div>
+                <h4>Add Monthly Recurring Bills (Or Auto-Discover from History)</h4>
+                <p>Reserve rent, mortgage, and subscriptions from Day 1 so your daily burn curve stays smooth and realistic.</p>
+              </div>
+            </div>
+            <div class="tut-step-item">
+              <div class="step-num">2</div>
+              <div>
+                <h4>Top Up Auto-Debit Checking Accounts Before Overdrafts Happen</h4>
+                <p>When upcoming auto-debits exceed your checking balance, tap the alert banner to pre-fill a fee-free transfer from your primary account.</p>
+              </div>
+            </div>
+            <div class="tut-step-item">
+              <div class="step-num">3</div>
+              <div>
+                <h4>Reconcile Credit Card Statements in Seconds</h4>
+                <p>Compare your e-statement against your ledger, defer late-posting near-cutoff charges in one tap, and settle the bill cleanly.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="tut-visuals single-visual">
+          <div class="zoomable" data-caption="Offline Recurring Bills &amp; Credit Card Verification Hub">
+            <div class="device-phone">
+              <img src="assets/img/screens/phone_recurring_card_verify.png" alt="Recurring Bills and Credit Card Hub" loading="lazy" />
+            </div>
+            <div class="screen-caption">▲ Recurring Bills &amp; Card Reconciliation</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tut-panel" id="tut-4" role="tabpanel">
+        <div>
+          <div class="tut-steps-list">
+            <div class="tut-step-item">
+              <div class="step-num">1</div>
+              <div>
+                <h4>Swipe the Home Hero Card Across 3 Views</h4>
+                <p>Switch effortlessly between Safe-to-Spend Balance, Monthly Daily Pace Curve, and 6M/12M Cashflow Comparison.</p>
+              </div>
+            </div>
+            <div class="tut-step-item">
+              <div class="step-num">2</div>
+              <div>
+                <h4>Drill Into Spending Donuts &amp; Auto-Allocate Category Budgets</h4>
+                <p>Toggle “Exclude Fixed Bills,” tap any parent category to inspect subcategories, and tap “✨ Auto-Allocate” for instant category budget guardrails.</p>
+              </div>
+            </div>
+            <div class="tut-step-item">
+              <div class="step-num">3</div>
+              <div>
+                <h4>Check Daily / Weekly / Monthly Money Fortune &amp; Share</h4>
+                <p>Follow personalized prescriptions and share privacy-masked Fortune Cards with friends.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="tut-visuals">
+          <div class="zoomable" data-caption="Spending Analytics with Inline Category Budgets">
+            <div class="device-phone">
+              <img src="assets/img/screens/phone_spending_analytics.png" alt="Spending Analytics" loading="lazy" />
+            </div>
+            <div class="screen-caption">▲ Spending Donut &amp; Category Budgets</div>
+          </div>
+          <div class="zoomable" data-caption="Privacy-Safe Shareable Money Fortune Card">
+            <div style="border-radius: 22px; overflow: hidden; box-shadow: var(--shadow-lg); border: 2px solid rgba(245, 158, 11, 0.45); max-width: 286px; margin: 0 auto;">
+              <img src="assets/img/screens/fortune_slip_card.png" alt="Money Fortune Card" loading="lazy" />
+            </div>
+            <div class="screen-caption">▲ Exported Money Fortune Card</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tut-panel" id="tut-5" role="tabpanel">
+        <div>
+          <div class="tut-steps-list">
+            <div class="tut-step-item">
+              <div class="step-num">1</div>
+              <div>
+                <h4>Share Household Expense Reports Without Merging Bank Lives</h4>
+                <p>Couples often prefer managing their own money while splitting shared expenses fairly. Tag shared purchases and export a clean vertical image, offline <code>.xlsx</code>, or Google Sheet in 1 tap—no awkward shared-ledger surveillance!</p>
+              </div>
+            </div>
+            <div class="tut-step-item">
+              <div class="step-num">2</div>
+              <div>
+                <h4>End-to-End AES-256 Google Drive Sync (Minimal <code>drive.file</code> Scope)</h4>
+                <p>PlanMap requests only the non-sensitive <code>drive.file</code> scope—it can never see any other files in your Google Drive, and your backups are encrypted with your passphrase before leaving your device.</p>
+              </div>
+            </div>
+            <div class="tut-step-item">
+              <div class="step-num">3</div>
+              <div>
+                <h4>Earn Check-In Points for Free AI Scans &amp; 3-Day Pro Passes</h4>
+                <p>Logging yesterday’s forgotten item automatically counts toward your streak (no penalty!), and No-Spend days earn +10 points too.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="tut-visuals">
+          <div class="zoomable" data-caption="Multi-Format Household &amp; Personal Report Export Center">
+            <div class="device-phone">
+              <img src="assets/img/screens/phone_reports_center.png" alt="Report Export Center" loading="lazy" />
+            </div>
+            <div class="screen-caption">▲ Filtered Reports (Image / Excel / Sheets)</div>
+          </div>
+          <div class="zoomable" data-caption="Gentle Check-In Calendar &amp; Points Reward Shop">
+            <div class="device-phone">
+              <img src="assets/img/screens/phone_points_reward_shop.png" alt="Points Reward Shop" loading="lazy" />
+            </div>
+            <div class="screen-caption">▲ Gentle Streak &amp; Points Shop</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 7: Gesture Cheat Sheet -->
+  <section class="section section-alt" id="gestures">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Quick Cheat-Sheet</span>
+        <h2>6 Effortless Gestures (Zero Settings-Menu Maze)</h2>
+      </div>
+
+      <div class="gesture-grid">
+        <div class="gesture-card">
+          <span class="gesture-badge">✏️ Tap Any Pencil</span>
+          <h4>Edit In-Place</h4>
+          <p>Tap any <code>✏️</code> icon next to Monthly Budget, Fixed Reserves, Category Budgets, or FX rates to edit on the spot.</p>
+        </div>
+        <div class="gesture-card">
+          <span class="gesture-badge">👆 Swipe Top Card</span>
+          <h4>3 Views in 1 Card</h4>
+          <p>Swipe left/right on the Hero Card for Safe-to-Spend ⇄ Daily Pace Curve ⇄ 6M/12M Cashflow Bars.</p>
+        </div>
+        <div class="gesture-card">
+          <span class="gesture-badge">⏱️ Long-Press Pills</span>
+          <h4>Customize Without Leaving</h4>
+          <p>Long-press any Quick Capsule, Category, Payee, or Transfer-Fee pill to rename, re-icon, or change default amounts.</p>
+        </div>
+        <div class="gesture-card">
+          <span class="gesture-badge">🔀 Drag Account A → B</span>
+          <h4>Instant Pre-Filled Transfer</h4>
+          <p>Hold one account capsule and drag onto another to pop open a transfer drawer with fee-free quota tracking.</p>
+        </div>
+        <div class="gesture-card">
+          <span class="gesture-badge">↔️ Swipe Transactions</span>
+          <h4>Right to Edit · Left to Delete (+Undo)</h4>
+          <p>Swipe right on any row to edit, or left to delete with an instant 5-second Undo bar at the bottom.</p>
+        </div>
+        <div class="gesture-card">
+          <span class="gesture-badge">❓ Top-Right “?”</span>
+          <h4>Replay Guided Spotlight</h4>
+          <p>Tap <code>?</code> anytime to launch interactive spotlight walkthroughs for Home, Future, Reports, or Cloud Sync.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 8: Honest Pricing & Points -->
+  <section class="section" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Transparent &amp; Fair Pricing</span>
+        <h2>Zero Ads · Zero Data Selling · About $1/Month</h2>
+        <p>No bank-credential harvesting, no behavioral ad tracking, and a generous Free Forever tier.<br />Upgrade to Pro only when you love it or want cloud AI receipt parsing &amp; multi-device sync!</p>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="price-card">
+          <div>
+            <div class="price-tier">🌱 Free Forever</div>
+            <div class="price-amount">$0 <span>/ 100% Ad-Free</span></div>
+            <div class="price-subnote">✓ Full everyday budgeting &amp; CSV/Financisto import</div>
+            <ul class="price-list">
+              <li>Unlimited transactions &amp; zero ads forever</li>
+              <li>3-Pool Anti-Illusion accounts (up to 5 active accounts)</li>
+              <li>Monthly Safe-to-Spend pace + 2 active Sinking Funds</li>
+              <li>0.9s Quick Capsules, Multi-Item Voice &amp; Wear OS Watch</li>
+              <li>Daily / Weekly / Monthly Money Fortune + This Month Donut</li>
+              <li>Manual AES-256 encrypted local &amp; Google Drive backups</li>
+              <li>3 complimentary formatted report exports</li>
+            </ul>
+          </div>
+          <a class="btn-secondary" style="background: var(--navy-900); justify-content: center;" href="#tutorials">Start Free Forever</a>
+        </div>
+
+        <div class="price-card featured">
+          <div class="popular-ribbon">👑 Most Popular · Includes 30-Day Free Trial</div>
+          <div>
+            <div class="price-tier">🚀 Pro Annual Plan</div>
+            <div class="price-amount">~$12.99 <span>/ yr (NT$390 · or ~$1.69/mo)</span></div>
+            <div class="price-subnote">★ ~3.5¢/day — Less than 1/8th the price of $109/yr apps!</div>
+            <ul class="price-list">
+              <li><strong>Everything in Free, plus:</strong></li>
+              <li>Unlimited accounts, multi-currency wallets &amp; fee-free transfer quotas</li>
+              <li>Unlimited 3-Mode Sinking Funds &amp; Custom Budget Trackers</li>
+              <li><strong>3 / 6 / 12-Month &amp; Custom Multi-Month Spending Analytics</strong></li>
+              <li><strong>AI Receipt Splitting &amp; AI Credit Card E-Statement Reconciliation</strong></li>
+              <li>Group Co-Buy Avatar Splitting &amp; Receivable (IOU) Settlement</li>
+              <li>Multi-Device (Phone / Fold / Tablet) Encrypted Google Drive Sync</li>
+              <li>Unlimited watermark-free Image, Offline Excel &amp; Google Sheets Reports</li>
+            </ul>
+          </div>
+          <a class="btn-primary" style="justify-content: center;" href="#top">Try All Pro Features Free for 30 Days</a>
+        </div>
+
+        <div class="price-card">
+          <div>
+            <div class="price-tier">💎 Early-Bird Lifetime Pro</div>
+            <div class="price-amount">~$22.99 <span>once (NT$690 Early Bird)</span></div>
+            <div class="price-subnote">✓ Pay once, own Pro forever—zero subscription fatigue</div>
+            <ul class="price-list">
+              <li>Permanent unlock for unlimited accounts, goals &amp; 3/6/12M analytics</li>
+              <li>Permanent multi-device encrypted Drive sync &amp; clean reports</li>
+              <li>Includes monthly baseline cloud AI receipt scan quota</li>
+              <li>Optional BYOK (Bring Your Own free Google AI Studio Key) support</li>
+              <li>Top up extra AI scans anytime using free daily check-in points</li>
+            </ul>
+          </div>
+          <a class="btn-secondary" style="background: var(--primary); border-color: var(--primary); justify-content: center;" href="#top">Unlock Lifetime Pro</a>
+        </div>
+      </div>
+
+      <div class="points-callout">
+        <div>
+          <h3>🪙 Good Habits Pay Off: Redeem Daily Check-In Points for Free AI &amp; Pro Passes!</h3>
+          <p>
+            No punishing streak resets—logging yesterday’s forgotten expense automatically restores your check-in, and tapping <strong>“🌿 No-Spend +10”</strong> on frugal days rewards restraint! Redeem your points directly inside the app:
+          </p>
+          <div class="points-chips">
+            <span class="points-chip">✨ 30 pts → +1 AI Receipt / Statement Scan</span>
+            <span class="points-chip">🛡️ 50 pts → Streak Make-Up Shield ×1</span>
+            <span class="points-chip">📊 60 pts → +1 Report Export</span>
+            <span class="points-chip">🎟️ 250 pts → 3-Day Full Pro Pass (Unlocks 3/6/12M Analytics)</span>
+          </div>
+        </div>
+        <div class="zoomable" data-caption="Points Reward Shop: Deterministic, non-inflating points redeemable for AI scans, reports &amp; 3-day Pro passes">
+          <div class="device-phone" style="max-width: 200px;">
+            <img src="assets/img/screens/phone_points_reward_shop.png" alt="Points Reward Shop" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a class="brand-link" href="#top" style="margin-bottom: 12px;">
+            <img class="brand-logo" src="assets/img/logo-512.png" alt="PlanMap" />
+            <span>PlanMap (錢圖)</span>
+          </a>
+          <p style="font-size: 0.9rem; color: #94A3B8; margin: 10px 0 0;">
+            Know what is truly safe to spend today, and map your financial future.<br />
+            Local-First · Zero Developer Servers · Zero Ads · No Bank Login Required.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="#three-questions">3 Core Money Questions</a></li>
+            <li><a href="#fast-log">0.9s Quick Log &amp; Wear OS Watch</a></li>
+            <li><a href="#oracle-analytics">Money Fortune &amp; Spending Donut</a></li>
+            <li><a href="#bills-cards">Offline Bill &amp; Credit Card Hub</a></li>
+            <li><a href="#tutorials">5-Minute Visual Guide</a></li>
+            <li><a href="#pricing">Fair Pricing &amp; Check-In Perks</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Language &amp; Legal</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">🇹🇼 切換至繁體中文版 (Traditional Chinese)</a></li>
+            <li><a href="privacy.html#en">Privacy Policy (English &amp; 中文)</a></li>
+            <li><a href="mailto:jongren@gmail.com">Contact Developer: jongren@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 PlanMap (<code>com.jongren.planmap</code>). All rights reserved.</span>
+        <span>All screenshots captured from fictional virtual demo ledgers on Android Emulators.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot Zoom Preview">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close Preview">✕</button>
+    <div class="lightbox-inner">
+      <img id="lightboxImg" src="" alt="" />
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

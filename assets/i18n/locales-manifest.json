@@ -1,0 +1,18 @@
+{
+  "masterLocale": "zh-TW",
+  "status": "master-review",
+  "plannedMarketLocales": [
+    { "code": "zh-TW", "label": "繁體中文", "appName": "錢圖 PlanMap", "ready": true },
+    { "code": "en", "label": "English", "appName": "PlanMap", "ready": false },
+    { "code": "ja-JP", "label": "日本語", "appName": "銭図 PlanMap", "ready": false },
+    { "code": "ko-KR", "label": "한국어", "appName": "돈지도 PlanMap", "ready": false },
+    { "code": "zh-CN", "label": "简体中文", "appName": "钱图 PlanMap", "ready": false },
+    { "code": "es", "label": "Español", "appName": "PlanMap", "ready": false },
+    { "code": "de", "label": "Deutsch", "appName": "PlanMap", "ready": false },
+    { "code": "fr", "label": "Français", "appName": "PlanMap", "ready": false },
+    { "code": "pt-BR", "label": "Português (Brasil)", "appName": "PlanMap", "ready": false },
+    { "code": "id", "label": "Bahasa Indonesia", "appName": "PlanMap", "ready": false },
+    { "code": "th", "label": "ไทย", "appName": "PlanMap", "ready": false },
+    { "code": "vi", "label": "Tiếng Việt", "appName": "PlanMap", "ready": false }
+  ]
+}
