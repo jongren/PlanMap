@@ -122,6 +122,16 @@
       border-radius: 5px;
       font-size: 0.9em;
     }
+  body { overflow-wrap: anywhere; }
+    @media (max-width: 480px) {
+      header { padding: 24px 14px; }
+      header h1 { font-size: 1.4rem; text-wrap: balance; }
+      main { margin: 16px auto; padding: 0 10px; }
+      section.card { padding: 18px 14px; }
+      section.card ul { padding-left: 1.25em; }
+      .lang-bar { flex-wrap: wrap; }
+      .lang-bar a { padding-block: 10px; }
+    }
   </style>
 </head>
 <body>
@@ -130,7 +140,7 @@
       <a class="back-home" href="index.html">← 返回繁體中文首頁與教學</a>
       <a class="back-home" href="en.html">← Back to English Guide</a>
     </div>
-    <h1>錢圖 MoneyNorth 隱私權政策 / Privacy Policy</h1>
+    <h1>錢圖 MoneyNorth <span style="white-space: nowrap">隱私權政策</span> / Privacy Policy</h1>
     <p>首頁看錢圖，內頁看前途。・Give your money direction.・帳本預設存本機・無廣告追蹤</p>
     <div class="lang-bar">
       <a href="#zh-tw">繁體中文</a>
@@ -142,7 +152,7 @@
     <!-- Traditional Chinese -->
     <section class="card" id="zh-tw">
       <h2>繁體中文｜隱私權政策</h2>
-      <p class="meta">最後更新日期：2026 年 12 月 25 日｜應用程式套件名稱：<code>com.jongren.planmap</code>｜目前官網與本政策提供語言：繁體中文、English</p>
+      <p class="meta">最後更新日期：2026 年 12 月 26 日｜應用程式套件名稱：<code>com.jongren.planmap</code>｜目前官網與本政策提供語言：繁體中文、English</p>
 
       <div class="highlight">
         <strong>核心承諾：</strong>《錢圖 MoneyNorth》採用 <strong>本機優先（Local-First）架構</strong>，開發者<strong>沒有自建任何帳務後端伺服器</strong>，不收集、不販賣、也不將您的消費習慣用於廣告推播或第三方行為追蹤。
@@ -160,7 +170,7 @@
       <ul>
         <li>僅當您主動連結 Google 帳號以進行加密備份同步或匯出 Google 試算表報表時，本 App 會向 Google 申請單一非敏感最小權限：<code>https://www.googleapis.com/auth/drive.file</code>。</li>
         <li><code>drive.file</code> 權限<strong>僅涵蓋本 App 建立或您明確授權的檔案</strong>（例如專屬備份資料夾 <code>/錢圖_PlanMap_帳本資料庫/</code>——沿用既有目錄名稱以維持向後相容——以及匯出之報表），本 App 無法檢視、列出或修改您 Google Drive 內的其他私人檔案。</li>
-        <li>自訂備份快照（<code>.pmbackup</code>）與多機同步差異檔（<code>.pmdelta</code>）在離開您的裝置前，皆已使用您設定之備份密碼以 <strong>PBKDF2 + AES-256-GCM</strong> 加密。<strong>注意：</strong>您主動匯出供閱讀或分享之 <strong>Google 試算表（Google Sheets）報表為可直接閱讀格式，不套用帳本備份密碼</strong>；分享前請先預覽確認所篩選的明細、備註與對象名稱。</li>
+        <li>自訂備份快照（<code>.pmbackup</code>）與多機同步差異檔（<code>.pmdelta</code>）在離開您的裝置前，皆已使用您設定之備份密碼以 <strong>PBKDF2 + AES-256-GCM</strong> 加密。<strong>注意：</strong>您主動匯出供閱讀或分享之 <strong>Excel 報表、對帳長圖與 Google 試算表均可直接閱讀，不套用帳本備份密碼</strong>；分享前請先預覽確認所篩選的明細、備註與對象名稱。</li>
         <li><strong>Google API 有限使用聲明（Limited Use Policy）：</strong>錢圖 MoneyNorth 對從 Google APIs 取得之資訊的使用與傳輸，完全遵守 <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>（包含 Limited Use 限制使用條款）。</li>
       </ul>
 
@@ -170,13 +180,13 @@
         <li><strong>台灣電子發票雙 QR 離線掃描：</strong>啟用台灣電子發票功能時，相機拍攝之兩個發票 QR Code 由裝置端離線條碼掃描與本機解碼器讀取，不會上傳影像至雲端，也不消耗 AI 辨識次數。</li>
         <li><strong>選用內建 AI 辨識與完整性驗證：</strong>免費與 Pro 皆可使用內建 AI，不必自行申請金鑰。只有您選擇辨識時，錢圖才會把所選圖片的縮小副本傳給 Google 以讀取收據或帳單內容；為防止濫用，Firebase App Check 與 Google Play Integrity 會處理完整性驗證權杖等技術資訊。請先遮住姓名、帳號與卡號；您也可以直接手動記帳。</li>
         <li><strong>技術架構、不用於模型訓練條款與安全留存說明：</strong>本 App <strong>不在 App 內放入開發者共用的 Gemini 金鑰</strong>；內建 AI 通道採用綁定有效計費之 <strong>Google 付費服務層級（Paid Services）</strong>搭配 <strong>Firebase AI Logic</strong> 與 <strong>Firebase App Check / Play Integrity</strong>，全程透過 HTTPS/TLS 加密傳輸。依 Google Gemini API 付費服務條款與 Firebase AI Logic 資料治理規範，<strong>Google 不會使用透過內建通道傳送的圖片與辨識結果改善產品或訓練模型；但基於安全、防止濫用與法規需要，Google 仍可能短期保留或審查相關內容</strong>。<strong>請注意：傳送前的縮圖處理僅為縮小圖片尺寸與解析度，並非自動遮蔽個人資料。</strong>外部分享圖片至本 App 時，系統亦會先詢問確認，未經您點選「用 AI 辨識」並完成首次同意前不會上傳。</li>
-        <li><strong>Pro 選用個人 Google AI 金鑰（BYOK）與區域／適用資格差異：</strong>若您為有效 Pro 用戶並於進階設定填入個人 Google AI 金鑰，開啟後辨識會優先使用您的個人金鑰直連 Google Gemini API（<code>generativelanguage.googleapis.com</code>），資料用途與費用依該金鑰所屬專案及您所在地適用之 <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">Gemini API 服務條款</a>而定：若該金鑰所屬專案已綁定有效計費，可適用付費服務條款；<strong>若適用未付費／免費服務條款，送出內容與回應可能被 Google 用於產品與模型改進及人工審閱，且官方條款明定免費層級不得傳送個人、機密或敏感資料</strong>（若不確定，請清除個人金鑰改用內建辨識或手動輸入）。此外，使用 AI 辨識功能須符合相關服務條款之年齡（如年滿 18 歲）與適用地區規範（歐洲經濟區 EEA、英國與瑞士另有僅可提供付費服務及資料使用規範差異）。</li>
-        <li><strong>脫敏 CSV 格式相容回報（選用）：</strong>當匯入不支援的 CSV 時，若您主動點擊回報格式，App 僅在裝置本機將文字與金額轉為字數／格式遮罩（不含真實金額與文字），並交由您本人的郵件軟體預覽確認後才寄出。</li>
+        <li><strong>Pro 選用個人 Google AI 金鑰（BYOK）與區域／適用資格差異：</strong>目前版本停用此通道，既有金鑰不會用於辨識。若未來開放，限符合資格的 Pro 用戶主動確認後啟用。金鑰加密存放在本機，可隨時清除。選用辨識時，所選圖片的縮小副本及辨識指令會傳給 Google，個人 API 專案可能另行收費。開啟後辨識會優先使用您的個人金鑰直連 Google Gemini API（<code>generativelanguage.googleapis.com</code>），資料用途與費用依該金鑰所屬專案及您所在地適用之 <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">Gemini API 服務條款</a>而定：若該金鑰所屬專案已綁定有效計費，可適用付費服務條款；<strong>若適用未付費／免費服務條款，送出內容與回應可能被 Google 用於產品與模型改進及人工審閱，且官方條款明定免費層級不得傳送個人、機密或敏感資料</strong>（若不確定，請清除個人金鑰改用內建辨識或手動輸入）。此外，使用 AI 辨識功能須符合相關服務條款之年齡（如年滿 18 歲）與適用地區規範（歐洲經濟區 EEA、英國與瑞士另有僅可提供付費服務及資料使用規範差異）。</li>
+        <li><strong>CSV 格式相容回報（選用）</strong>　錢圖在本機遮罩樣本欄位與未識別自訂表頭，但標準表頭欄位、格式、部分收支類型文字、固定診斷錯誤類別、檔案大小、App 版本與裝置型號可能保留。請在預覽畫面與郵件草稿中檢查並刪除敏感內容，再決定是否寄出。若點選複製功能，回報內容才會進入系統剪貼簿。</li>
       </ul>
 
       <h3>4. 外幣匯率更新與 Google Play 結帳</h3>
       <ul>
-        <li>當您手動更新匯率，或帳本中有啟用外幣帳戶且執行每日背景維護排程時，本 App 會向公開匯率服務（<code>open.er-api.com</code> 或備援 <code>api.frankfurter.dev</code>）請求最新貨幣匯率報價；此請求與每日自動備份開關獨立，且<strong>不包含任何個人識別資訊、帳本明細或帳戶餘額</strong>。</li>
+        <li>當您手動更新匯率，或在啟用外幣帳戶後開啟 App 需更新過期匯率、執行每日背景維護時，本 App 會向公開匯率服務（<code>open.er-api.com</code> 或備援 <code>api.frankfurter.dev</code>）請求最新貨幣匯率報價；此請求與每日自動備份開關獨立，且<strong>不包含任何個人識別資訊、帳本明細或帳戶餘額</strong>。</li>
         <li>Pro 訂閱與終身買斷交易全程透過 <strong>Google Play Billing</strong> 處理，本 App 不會接觸或儲存您的信用卡號或付款帳戶資訊。</li>
       </ul>
 
@@ -194,7 +204,7 @@
     <!-- English -->
     <section class="card" id="en">
       <h2>English｜Privacy Policy</h2>
-      <p class="meta">Last Updated: December 25, 2026 | Package Name: <code>com.jongren.planmap</code> | Available Policy &amp; Guide Languages: Traditional Chinese, English</p>
+      <p class="meta">Last Updated: December 26, 2026 | Package Name: <code>com.jongren.planmap</code> | Available Policy &amp; Guide Languages: Traditional Chinese, English</p>
 
       <div class="highlight">
         <strong>Core Commitment:</strong> MoneyNorth (錢圖 MoneyNorth) is built on a <strong>Local-First architecture</strong> with <strong>zero developer-operated ledger servers</strong>. We do not collect, sell, rent, or use your financial records for advertising or behavioral profiling.
@@ -212,7 +222,7 @@
       <ul>
         <li>Only when you explicitly link your Google account for backup sync or spreadsheet export does MoneyNorth request the single non-sensitive scope: <code>https://www.googleapis.com/auth/drive.file</code>.</li>
         <li>The <code>drive.file</code> scope covers <strong>only files and folders created by MoneyNorth or explicitly authorized by you</strong> (such as <code>/錢圖_PlanMap_帳本資料庫/</code>—kept for backward compatibility—and exported spreadsheets). MoneyNorth cannot view, list, or modify any other files in your Google Drive.</li>
-        <li>Custom backup snapshots (<code>.pmbackup</code>) and sync deltas (<code>.pmdelta</code>) are encrypted on your device using <strong>PBKDF2 + AES-256-GCM</strong> with your backup passphrase before upload. <strong>Important:</strong> Exported <strong>Google Sheets reports are readable directly in Google Sheets without your backup passphrase</strong> so you can view and share them—please review filtered items, notes, and names before sharing.</li>
+        <li>Custom backup snapshots (<code>.pmbackup</code>) and sync deltas (<code>.pmdelta</code>) are encrypted on your device using <strong>PBKDF2 + AES-256-GCM</strong> with your backup passphrase before upload. <strong>Important:</strong> Exported <strong>Excel workbooks, report images and Google Sheets are readable without your backup passphrase</strong> so you can view and share them—please review filtered items, notes, and names before sharing.</li>
         <li><strong>Google API Limited Use Disclosure:</strong> MoneyNorth's use and transfer to any other app of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements.</li>
       </ul>
 
@@ -222,13 +232,13 @@
         <li><strong>Taiwan e-Invoice Offline Dual-QR:</strong> When the Taiwan e-invoice feature is enabled, the two invoice QR codes are decoded offline on your device without uploading images or consuming AI quota.</li>
         <li><strong>Optional Built-In AI Scanning &amp; Integrity Checks:</strong> Free and Pro use the same built-in AI service. Only when you choose to scan does MoneyNorth send a resized copy of the selected image to Google to extract receipt or statement details, while Firebase App Check and Google Play Integrity process technical information (including integrity tokens) to prevent abuse. Please cover names, account numbers, and card numbers first. You can always enter transactions manually instead.</li>
         <li><strong>Technical Architecture, Key Isolation &amp; Paid-Services Data Governance:</strong> We <strong>do not embed a developer-shared Gemini API key inside the app</strong>; built-in AI requests run on Google’s billing-enabled <strong>Paid Services tier</strong> over HTTPS/TLS via <strong>Firebase AI Logic</strong> protected by <strong>Firebase App Check / Play Integrity</strong>. Under the Gemini API Paid Services terms and Firebase AI Logic data governance, <strong>Google does not use these images or responses to improve its products or train models; however, Google may retain or review content temporarily for security, abuse-prevention, or legal purposes</strong>. <strong>Note: Image downscaling only reduces resolution/dimensions and does not automatically redact personal data.</strong> Images shared from external apps always ask for your confirmation first and are never uploaded unless you explicitly choose “Scan with AI” and accept the first-use disclosure.</li>
-        <li><strong>Optional Personal Google AI Keys (Pro BYOK), Eligibility &amp; Regional Terms:</strong> If an active Pro user configures a personal Google AI key, AI scanning uses that personal key first (connecting directly to <code>generativelanguage.googleapis.com</code>). Data use and charges depend on the Cloud project behind your key and the <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">Gemini API Terms of Service</a> applicable in your region: keys backed by active Cloud Billing may qualify for Paid Services terms, whereas <strong>under the Unpaid / Free Tier terms, Google may use submissions and responses for product/model improvement and human review, and prohibits submitting personal, confidential, or sensitive information</strong> (if unsure, clear your personal key to use built-in scanning or enter details manually). Users of AI scanning features must meet applicable age requirements (such as 18+) and regional rules (note that Paid-Services-only and region-specific terms apply in the EEA, UK, and Switzerland).</li>
-        <li><strong>Optional Anonymized CSV Schema Report:</strong> If you choose to report an unsupported CSV layout, MoneyNorth masks all text and numbers locally into character-count/type placeholders and opens your own email client so you can inspect the plain-text report before sending.</li>
+        <li><strong>Optional Personal Google AI Keys (Pro BYOK), Eligibility &amp; Regional Terms:</strong> This channel is disabled in this release, including for previously saved keys. If made available, eligible Pro users must confirm before activation. Keys are encrypted locally and can be cleared. Scanning sends the resized image and extraction instructions to Google and may incur separate API project charges. Scanning uses that personal key first (connecting directly to <code>generativelanguage.googleapis.com</code>). Data use and charges depend on the Cloud project behind your key and the <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">Gemini API Terms of Service</a> applicable in your region: keys backed by active Cloud Billing may qualify for Paid Services terms, whereas <strong>under the Unpaid / Free Tier terms, Google may use submissions and responses for product/model improvement and human review, and prohibits submitting personal, confidential, or sensitive information</strong> (if unsure, clear your personal key to use built-in scanning or enter details manually). Users of AI scanning features must meet applicable age requirements (such as 18+) and regional rules (note that Paid-Services-only and region-specific terms apply in the EEA, UK, and Switzerland).</li>
+        <li><strong>Optional CSV format report</strong>　MoneyNorth masks sample fields and unrecognized custom headers locally. Recognized standard headers, formats, some type labels, diagnostic error categories, file size, app version and device model may remain visible. Review the preview and email draft and remove sensitive information before deciding whether to send it. Only when you tap Copy is a report placed on the system clipboard.</li>
       </ul>
 
       <h3>4. Foreign Exchange Rate Updates &amp; Google Play Billing</h3>
       <ul>
-        <li>MoneyNorth may request public exchange rates from <code>open.er-api.com</code> or fallback <code>api.frankfurter.dev</code> manually or during scheduled daily maintenance when foreign-currency accounts are active (independent of the daily auto-backup toggle). These requests never include personal identifiers, ledger entries, or account balances.</li>
+        <li>MoneyNorth may request public exchange rates from <code>open.er-api.com</code> or fallback <code>api.frankfurter.dev</code> on request or, for active foreign-currency accounts, on launch when rates are stale or during daily maintenance (independent of the daily auto-backup toggle). These requests never include personal identifiers, ledger entries, or account balances.</li>
         <li>Pro subscriptions and lifetime purchases are processed through <strong>Google Play Billing</strong>; MoneyNorth never receives or stores your payment card details.</li>
       </ul>
 

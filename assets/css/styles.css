@@ -36,7 +36,6 @@
 }
 
 html {
-  scroll-behavior: smooth;
   font-size: 16px;
 }
 
@@ -51,6 +50,7 @@ body {
 }
 
 img {
+  height: auto;
   max-width: 100%;
   display: block;
 }
@@ -998,6 +998,12 @@ a {
   align-items: stretch;
 }
 
+.pricing-grid.two-cards {
+  grid-template-columns: 1fr 1.08fr;
+  max-width: 920px;
+  margin-inline: auto;
+}
+
 .price-card {
   background: var(--card);
   border: 1px solid var(--border);
@@ -1551,7 +1557,7 @@ a {
 }
 
 /* Responsive Breakpoints */
-@media (max-width: 1220px) {
+@media (max-width: 1460px) {
   .nav-links {
     display: none;
     position: absolute;
@@ -1589,7 +1595,8 @@ a {
   }
 
   .questions-grid,
-  .pricing-grid {
+  .pricing-grid,
+  .pricing-grid.two-cards {
     grid-template-columns: 1fr;
   }
 
@@ -1655,4 +1662,30 @@ a {
   .tut-panel {
     padding: 22px 18px;
   }
+}
+
+/* Keep embedded tables scrollable without widening the viewport. */
+.points-box, .points-two-col > *, .tut-panel > * { min-width: 0; }
+.points-table { min-width: 440px; }
+.nav-inner { max-width: 1500px; }
+.nav-links.open { max-height: calc(100dvh - 74px); overflow-y: auto; }
+#tutorials { scroll-margin-top: 16px; }
+@media (max-width: 768px) {
+  .nav-inner { padding: 8px 12px; }
+  .lang-pill, .mobile-menu-btn { min-height: 44px; align-items: center; }
+  .nav-links.open a { display: flex; align-items: center; min-height: 44px; }
+  .container { padding-inline: 16px; overflow-wrap: anywhere; }
+  #tutorials .section-header { margin-bottom: 18px; }
+  #tutorials h2 { font-size: 1.5rem; line-height: 1.35; }
+  .tutorial-tabs { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; margin-bottom: 16px; }
+  .tut-tab-btn { min-height: 46px; padding: 9px 6px; border-radius: 14px; line-height: 1.35; }
+  .tut-tab-btn:last-child { grid-column: 1 / -1; }
+  .points-box, .tut-panel { padding: 16px 12px; }
+}
+@media (max-width: 440px) {
+  .brand-link { gap: 6px; font-size: .94rem; white-space: normal; flex-shrink: 1; }
+  .brand-logo { width: 30px; height: 30px; }
+  .mobile-menu-btn { font-size: 0; padding: 0; min-width: 44px; justify-content: center; }
+  .mobile-menu-btn::before { content: "☰"; font-size: 1.2rem; }
+  .lang-pill { padding: 6px 8px; white-space: nowrap; }
 }
